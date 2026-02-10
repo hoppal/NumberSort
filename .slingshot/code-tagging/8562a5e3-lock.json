@@ -1,0 +1,2209 @@
+{
+  "API_GUIDE.md": {
+    "filename": "API_GUIDE.md",
+    "path": "API_GUIDE.md",
+    "version": "1.1",
+    "chunks": {
+      "83a38a": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770709441,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "ddd8a7c6",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "83a38a",
+        "hash": "7fd095bd",
+        "encoded": "#%20NumberSort%20Application%20-%20API%20Guide",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "83a38a",
+        "hash": "5ac33061",
+        "encoded": "##%20Overview",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "83a38a",
+        "hash": "33938da7",
+        "encoded": "The%20NumberSort%20Application%20is%20a%20RESTful%20API%20service%20powered%20by%20the%20Slingshot%20framework,%20developed%20by%20Publicis%20Sapient.%20This%20application%20provides%20number%20sorting%20capabilities%20with%20multiple%20algorithms%20and%20comprehensive%20health%20monitoring.",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "83a38a",
+        "hash": "40aa506d",
+        "encoded": "**Version:**%201.0.0",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "83a38a",
+        "hash": "85da7909",
+        "encoded": "**Author:**%20Publicis%20Sapient",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "83a38a",
+        "hash": "1a358fcf",
+        "encoded": "**Framework:**%20Slingshot",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "83a38a",
+        "hash": "4adcf86a",
+        "encoded": "##%20Base%20URL",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "83a38a",
+        "hash": "be324ff5",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "83a38a",
+        "hash": "e8618c05",
+        "encoded": "http://localhost:3000",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "83a38a",
+        "hash": "585a461f",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "83a38a",
+        "hash": "a716a798",
+        "encoded": "##%20Available%20Endpoints",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "83a38a",
+        "hash": "2c2df501",
+        "encoded": "###%201.%20Root%20Endpoint%20(%60/%60)",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "83a38a",
+        "hash": "467a9bfa",
+        "encoded": "**Method:**%20GET",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "83a38a",
+        "hash": "8a03c9df",
+        "encoded": "**Purpose:**%20Get%20basic%20application%20information%20and%20available%20endpoints",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "83a38a",
+        "hash": "9a90630c",
+        "encoded": "**Request:**",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "83a38a",
+        "hash": "1848f8f9",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "83a38a",
+        "hash": "4e2cdd26",
+        "encoded": "curl%20http://localhost:3000/",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "83a38a",
+        "hash": "149ea669",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "83a38a",
+        "hash": "652ebf85",
+        "encoded": "**Response:**",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "83a38a",
+        "hash": "aaa70cc7",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "83a38a",
+        "hash": "d2826654",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "83a38a",
+        "hash": "4217052c",
+        "encoded": "%22message%22:%20%22NumberSort%20Application%20-%20Powered%20by%20Slingshot%22,",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "83a38a",
+        "hash": "3867e3de",
+        "encoded": "%22author%22:%20%22Publicis%20Sapient%22,",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "83a38a",
+        "hash": "cc8ce1c5",
+        "encoded": "%22version%22:%20%221.0.0%22,",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "83a38a",
+        "hash": "f19beb78",
+        "encoded": "%22endpoints%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "83a38a",
+        "hash": "61bca232",
+        "encoded": "%22health%22:%20%22/health%22,",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "83a38a",
+        "hash": "ed85228f",
+        "encoded": "%22api%22:%20%22/api%22,",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "83a38a",
+        "hash": "fbbca1ff",
+        "encoded": "%22sort%22:%20%22/api/sort%22",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "83a38a",
+        "hash": "6bb93cd8",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "83a38a",
+        "hash": "18a01d7a",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "83a38a",
+        "hash": "1b754c76",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "83a38a",
+        "hash": "ee3aeb44",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "83a38a",
+        "hash": "6f70ef19",
+        "encoded": "###%202.%20Health%20Check%20Endpoint%20(%60/health%60)",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "83a38a",
+        "hash": "1620ba5b",
+        "encoded": "**Method:**%20GET",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "83a38a",
+        "hash": "62a50d4f",
+        "encoded": "**Purpose:**%20Monitor%20application%20health%20and%20uptime",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "83a38a",
+        "hash": "60e0625d",
+        "encoded": "**Request:**",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "83a38a",
+        "hash": "bd42d68f",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "83a38a",
+        "hash": "5c52a91c",
+        "encoded": "curl%20http://localhost:3000/health",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "83a38a",
+        "hash": "6770b6ad",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "83a38a",
+        "hash": "c3748b01",
+        "encoded": "**Response:**",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "83a38a",
+        "hash": "419b2a37",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "83a38a",
+        "hash": "f73b2881",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "83a38a",
+        "hash": "b34d7092",
+        "encoded": "%22status%22:%20%22UP%22,",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "83a38a",
+        "hash": "11468f33",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22,",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "83a38a",
+        "hash": "e4863941",
+        "encoded": "%22uptime%22:%20%222h%2015m%2030s%22,",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "83a38a",
+        "hash": "e7369429",
+        "encoded": "%22environment%22:%20%22development%22,",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "83a38a",
+        "hash": "22b909cf",
+        "encoded": "%22version%22:%20%221.0.0%22,",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "83a38a",
+        "hash": "6327dfdc",
+        "encoded": "%22memory%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "83a38a",
+        "hash": "8dab8890",
+        "encoded": "%22used%22:%20%2245.2%20MB%22,",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "83a38a",
+        "hash": "1c6cec41",
+        "encoded": "%22total%22:%20%22128%20MB%22",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "83a38a",
+        "hash": "86a459e7",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "83a38a",
+        "hash": "e744d313",
+        "encoded": "%22system%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "83a38a",
+        "hash": "226f61b4",
+        "encoded": "%22platform%22:%20%22darwin%22,",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "83a38a",
+        "hash": "1d33a881",
+        "encoded": "%22nodeVersion%22:%20%22v22.20.0%22",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "83a38a",
+        "hash": "912d88e4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "83a38a",
+        "hash": "f706ff69",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "83a38a",
+        "hash": "dfb5484c",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "83a38a",
+        "hash": "55808ca0",
+        "encoded": "**Health%20Status%20Indicators:**",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "83a38a",
+        "hash": "78d0cd1d",
+        "encoded": "-%20%60UP%60:%20Application%20is%20running%20normally",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "83a38a",
+        "hash": "e4ea0fb8",
+        "encoded": "-%20%60DOWN%60:%20Application%20is%20experiencing%20issues",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "83a38a",
+        "hash": "f3952efb",
+        "encoded": "-%20%60DEGRADED%60:%20Application%20is%20running%20but%20with%20reduced%20performance",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "83a38a",
+        "hash": "08f96a84",
+        "encoded": "###%203.%20API%20Information%20Endpoint%20(%60/api%60)",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "83a38a",
+        "hash": "0e43dfc9",
+        "encoded": "**Method:**%20GET",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "83a38a",
+        "hash": "c9c0bcf7",
+        "encoded": "**Purpose:**%20Get%20detailed%20API%20documentation%20and%20endpoint%20information",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "83a38a",
+        "hash": "d75f15c9",
+        "encoded": "**Request:**",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "83a38a",
+        "hash": "874207f3",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "83a38a",
+        "hash": "3476cf51",
+        "encoded": "curl%20http://localhost:3000/api",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "83a38a",
+        "hash": "94e37d99",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "83a38a",
+        "hash": "e9568183",
+        "encoded": "**Response:**",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "83a38a",
+        "hash": "028b8a3d",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "83a38a",
+        "hash": "0df3ccb1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "83a38a",
+        "hash": "f8193b3a",
+        "encoded": "%22name%22:%20%22NumberSort%20API%22,",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "83a38a",
+        "hash": "84efcf92",
+        "encoded": "%22version%22:%20%221.0.0%22,",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "83a38a",
+        "hash": "03a6f584",
+        "encoded": "%22description%22:%20%22RESTful%20API%20for%20sorting%20numbers%20with%20multiple%20algorithms%22,",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "83a38a",
+        "hash": "7dfcccf3",
+        "encoded": "%22endpoints%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "83a38a",
+        "hash": "cc372505",
+        "encoded": "%22/api/sort%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "83a38a",
+        "hash": "668b2e0c",
+        "encoded": "%22method%22:%20%22POST%22,",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "83a38a",
+        "hash": "546f6346",
+        "encoded": "%22description%22:%20%22Sort%20an%20array%20of%20numbers%22,",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "83a38a",
+        "hash": "147e64b9",
+        "encoded": "%22parameters%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "83a38a",
+        "hash": "b6b9e71d",
+        "encoded": "%22numbers%22:%20%22array%20of%20numbers%20(required)%22,",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "83a38a",
+        "hash": "e4426b0a",
+        "encoded": "%22algorithm%22:%20%22sorting%20algorithm%20(optional:%20quicksort,%20mergesort,%20bubblesort)%22,",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "83a38a",
+        "hash": "d4e5d8ae",
+        "encoded": "%22order%22:%20%22sort%20order%20(optional:%20asc,%20desc)%22",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "83a38a",
+        "hash": "21cc0f70",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "83a38a",
+        "hash": "998d938c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "83a38a",
+        "hash": "abb08ef2",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "83a38a",
+        "hash": "5058cafe",
+        "encoded": "%22supportedAlgorithms%22:%20%5B%22quicksort%22,%20%22mergesort%22,%20%22bubblesort%22%5D,",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "83a38a",
+        "hash": "da923b20",
+        "encoded": "%22defaultAlgorithm%22:%20%22quicksort%22,",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "83a38a",
+        "hash": "bdb78454",
+        "encoded": "%22defaultOrder%22:%20%22asc%22",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "83a38a",
+        "hash": "34001782",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "83a38a",
+        "hash": "062ff69e",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "83a38a",
+        "hash": "07f11c2b",
+        "encoded": "###%204.%20Number%20Sorting%20Endpoint%20(%60/api/sort%60)",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "83a38a",
+        "hash": "1040468b",
+        "encoded": "**Method:**%20POST",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "83a38a",
+        "hash": "09d95757",
+        "encoded": "**Purpose:**%20Sort%20an%20array%20of%20numbers%20using%20specified%20algorithm%20and%20order",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "83a38a",
+        "hash": "1d143b07",
+        "encoded": "**Request%20Format:**",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "83a38a",
+        "hash": "2becb966",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "83a38a",
+        "hash": "5f406a3f",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "83a38a",
+        "hash": "2e6d6982",
+        "encoded": "%22numbers%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D,",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "83a38a",
+        "hash": "9e852c41",
+        "encoded": "%22algorithm%22:%20%22quicksort%22,",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "83a38a",
+        "hash": "12228a63",
+        "encoded": "%22order%22:%20%22asc%22",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "83a38a",
+        "hash": "2de22ffd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "83a38a",
+        "hash": "ffa9b2a8",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "83a38a",
+        "hash": "88aaf5e3",
+        "encoded": "**Parameters:**",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "83a38a",
+        "hash": "f026cd93",
+        "encoded": "-%20%60numbers%60%20(required):%20Array%20of%20numbers%20to%20sort",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "83a38a",
+        "hash": "fbdc2735",
+        "encoded": "-%20%60algorithm%60%20(optional):%20Sorting%20algorithm%20-%20%60quicksort%60,%20%60mergesort%60,%20or%20%60bubblesort%60%20(default:%20%60quicksort%60)",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "83a38a",
+        "hash": "6d0b8244",
+        "encoded": "-%20%60order%60%20(optional):%20Sort%20order%20-%20%60asc%60%20or%20%60desc%60%20(default:%20%60asc%60)",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "83a38a",
+        "hash": "b7b865a8",
+        "encoded": "**Example%20Requests:**",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "83a38a",
+        "hash": "47cf5834",
+        "encoded": "####%20Basic%20Sorting%20(Ascending%20Quicksort)",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "83a38a",
+        "hash": "c9340401",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "83a38a",
+        "hash": "e6ed8c4d",
+        "encoded": "curl%20-X%20POST%20http://localhost:3000/api/sort%20%5C",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "83a38a",
+        "hash": "0f8e2663",
+        "encoded": "-H%20%22Content-Type:%20application/json%22%20%5C",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "83a38a",
+        "hash": "f8b7ecf2",
+        "encoded": "-d%20'%7B",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "83a38a",
+        "hash": "f2d3b245",
+        "encoded": "%22numbers%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "83a38a",
+        "hash": "8cfd36d7",
+        "encoded": "%7D'",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "83a38a",
+        "hash": "262a6d47",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "83a38a",
+        "hash": "48e49c28",
+        "encoded": "####%20Descending%20Mergesort",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "83a38a",
+        "hash": "4edbd0fd",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "83a38a",
+        "hash": "6ddaae87",
+        "encoded": "curl%20-X%20POST%20http://localhost:3000/api/sort%20%5C",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "83a38a",
+        "hash": "77bdd1a0",
+        "encoded": "-H%20%22Content-Type:%20application/json%22%20%5C",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "83a38a",
+        "hash": "38c350c6",
+        "encoded": "-d%20'%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "83a38a",
+        "hash": "38d22f7f",
+        "encoded": "%22numbers%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D,",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "83a38a",
+        "hash": "cee7d7a9",
+        "encoded": "%22algorithm%22:%20%22mergesort%22,",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "83a38a",
+        "hash": "4a2d3bb7",
+        "encoded": "%22order%22:%20%22desc%22",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "83a38a",
+        "hash": "551b4215",
+        "encoded": "%7D'",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "83a38a",
+        "hash": "b5b113d9",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "83a38a",
+        "hash": "5671b510",
+        "encoded": "####%20Bubblesort%20with%20Mixed%20Numbers",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "83a38a",
+        "hash": "12639a26",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "83a38a",
+        "hash": "2ce80238",
+        "encoded": "curl%20-X%20POST%20http://localhost:3000/api/sort%20%5C",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "83a38a",
+        "hash": "45a7efef",
+        "encoded": "-H%20%22Content-Type:%20application/json%22%20%5C",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "83a38a",
+        "hash": "6e43a109",
+        "encoded": "-d%20'%7B",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "83a38a",
+        "hash": "28bb15d3",
+        "encoded": "%22numbers%22:%20%5B-5,%200,%2042,%20-12,%207,%20100,%20-3%5D,",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "83a38a",
+        "hash": "72337419",
+        "encoded": "%22algorithm%22:%20%22bubblesort%22,",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "83a38a",
+        "hash": "a1a11575",
+        "encoded": "%22order%22:%20%22asc%22",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "83a38a",
+        "hash": "12551c08",
+        "encoded": "%7D'",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "83a38a",
+        "hash": "3090eeb6",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "83a38a",
+        "hash": "68b13a21",
+        "encoded": "**Response%20Format:**",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "83a38a",
+        "hash": "16c0a630",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "83a38a",
+        "hash": "deb4f098",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "83a38a",
+        "hash": "0d5484bd",
+        "encoded": "%22success%22:%20true,",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "83a38a",
+        "hash": "43512ec8",
+        "encoded": "%22data%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "83a38a",
+        "hash": "a4c0ad4a",
+        "encoded": "%22original%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D,",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "83a38a",
+        "hash": "ac018a94",
+        "encoded": "%22sorted%22:%20%5B11,%2012,%2022,%2025,%2034,%2064,%2090%5D,",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "83a38a",
+        "hash": "54ee5625",
+        "encoded": "%22algorithm%22:%20%22quicksort%22,",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "83a38a",
+        "hash": "e14d161d",
+        "encoded": "%22order%22:%20%22asc%22,",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "83a38a",
+        "hash": "258ae01f",
+        "encoded": "%22executionTime%22:%20%222.45ms%22,",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "83a38a",
+        "hash": "2c71c7e3",
+        "encoded": "%22arraySize%22:%207",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "83a38a",
+        "hash": "f06dd6d8",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "83a38a",
+        "hash": "f6c1b02e",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "83a38a",
+        "hash": "2ec69243",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "83a38a",
+        "hash": "cea911cf",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "83a38a",
+        "hash": "f236e49d",
+        "encoded": "##%20Error%20Handling",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "83a38a",
+        "hash": "d2b4b5ae",
+        "encoded": "###%20Common%20Error%20Responses",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "83a38a",
+        "hash": "08aca834",
+        "encoded": "####%20400%20Bad%20Request%20-%20Invalid%20Input",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "83a38a",
+        "hash": "6d25e3e0",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "83a38a",
+        "hash": "247d1565",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "83a38a",
+        "hash": "349cadbe",
+        "encoded": "%22success%22:%20false,",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "83a38a",
+        "hash": "495e6fb7",
+        "encoded": "%22error%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "83a38a",
+        "hash": "9ccf1cab",
+        "encoded": "%22code%22:%20%22INVALID_INPUT%22,",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "83a38a",
+        "hash": "516aca7e",
+        "encoded": "%22message%22:%20%22Numbers%20array%20is%20required%20and%20must%20contain%20at%20least%20one%20number%22,",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "83a38a",
+        "hash": "4fb7def5",
+        "encoded": "%22details%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "83a38a",
+        "hash": "6791950b",
+        "encoded": "%22field%22:%20%22numbers%22,",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "83a38a",
+        "hash": "6b9ff54b",
+        "encoded": "%22received%22:%20%22undefined%22,",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "83a38a",
+        "hash": "a9ce4d26",
+        "encoded": "%22expected%22:%20%22array%20of%20numbers%22",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "83a38a",
+        "hash": "acd7fbb9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "83a38a",
+        "hash": "125eef41",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "83a38a",
+        "hash": "05a6baef",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "83a38a",
+        "hash": "0e2a48cb",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "83a38a",
+        "hash": "82aa2141",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "83a38a",
+        "hash": "d31b5709",
+        "encoded": "####%20400%20Bad%20Request%20-%20Invalid%20Algorithm",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "83a38a",
+        "hash": "08e83343",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "83a38a",
+        "hash": "326de5a1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "83a38a",
+        "hash": "b03ce09e",
+        "encoded": "%22success%22:%20false,",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "83a38a",
+        "hash": "b8ffed7a",
+        "encoded": "%22error%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "83a38a",
+        "hash": "5680465a",
+        "encoded": "%22code%22:%20%22INVALID_ALGORITHM%22,",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "83a38a",
+        "hash": "344b2e8f",
+        "encoded": "%22message%22:%20%22Unsupported%20sorting%20algorithm%22,",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "83a38a",
+        "hash": "3d16c6fe",
+        "encoded": "%22details%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "83a38a",
+        "hash": "7aa5468c",
+        "encoded": "%22field%22:%20%22algorithm%22,",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "83a38a",
+        "hash": "49c41857",
+        "encoded": "%22received%22:%20%22invalidalgorithm%22,",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "83a38a",
+        "hash": "51231093",
+        "encoded": "%22supported%22:%20%5B%22quicksort%22,%20%22mergesort%22,%20%22bubblesort%22%5D",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "83a38a",
+        "hash": "699b62c2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "83a38a",
+        "hash": "b0ff776e",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "83a38a",
+        "hash": "0a583dfc",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "83a38a",
+        "hash": "5b361ecf",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "83a38a",
+        "hash": "3158379a",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "83a38a",
+        "hash": "2801533d",
+        "encoded": "####%20404%20Not%20Found",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "83a38a",
+        "hash": "f838b34f",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "83a38a",
+        "hash": "b24bf9d1",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "83a38a",
+        "hash": "4076ecb1",
+        "encoded": "%22success%22:%20false,",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "83a38a",
+        "hash": "7864ebbc",
+        "encoded": "%22error%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "83a38a",
+        "hash": "9b6e3736",
+        "encoded": "%22code%22:%20%22ENDPOINT_NOT_FOUND%22,",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "83a38a",
+        "hash": "f877b13f",
+        "encoded": "%22message%22:%20%22The%20requested%20endpoint%20does%20not%20exist%22,",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "83a38a",
+        "hash": "46633360",
+        "encoded": "%22details%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "83a38a",
+        "hash": "2b9a05b2",
+        "encoded": "%22path%22:%20%22/invalid/endpoint%22,",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "83a38a",
+        "hash": "d26854ed",
+        "encoded": "%22method%22:%20%22GET%22,",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "83a38a",
+        "hash": "b456212d",
+        "encoded": "%22availableEndpoints%22:%20%5B%22/%22,%20%22/health%22,%20%22/api%22,%20%22/api/sort%22%5D",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "83a38a",
+        "hash": "0a685fe7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "83a38a",
+        "hash": "2df3cf74",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "83a38a",
+        "hash": "9430b586",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "83a38a",
+        "hash": "ed507790",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "83a38a",
+        "hash": "83245c39",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "83a38a",
+        "hash": "f4972b4f",
+        "encoded": "####%20500%20Internal%20Server%20Error",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "83a38a",
+        "hash": "25b55783",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "83a38a",
+        "hash": "e078fa29",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "83a38a",
+        "hash": "e7034aeb",
+        "encoded": "%22success%22:%20false,",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "83a38a",
+        "hash": "a081ea05",
+        "encoded": "%22error%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "83a38a",
+        "hash": "7ace4d90",
+        "encoded": "%22code%22:%20%22INTERNAL_ERROR%22,",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "83a38a",
+        "hash": "7f491f09",
+        "encoded": "%22message%22:%20%22An%20unexpected%20error%20occurred%20while%20processing%20the%20request%22,",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "83a38a",
+        "hash": "48e8ec47",
+        "encoded": "%22details%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "83a38a",
+        "hash": "997e40fc",
+        "encoded": "%22requestId%22:%20%22req-123456789%22",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "83a38a",
+        "hash": "58b80ca9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "83a38a",
+        "hash": "5bb9cc0d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "83a38a",
+        "hash": "107a6359",
+        "encoded": "%22timestamp%22:%20%222026-02-10T07:40:50.660Z%22",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "83a38a",
+        "hash": "b7fe04d4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "83a38a",
+        "hash": "57c4acd8",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "83a38a",
+        "hash": "c4af71bc",
+        "encoded": "##%20Input%20Validation%20Rules",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "83a38a",
+        "hash": "a6b33666",
+        "encoded": "###%20Numbers%20Array",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "83a38a",
+        "hash": "deb50500",
+        "encoded": "-%20**Required:**%20Yes",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "83a38a",
+        "hash": "377dd391",
+        "encoded": "-%20**Type:**%20Array",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "83a38a",
+        "hash": "ebc836b0",
+        "encoded": "-%20**Min%20Length:**%201",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "83a38a",
+        "hash": "70599dc5",
+        "encoded": "-%20**Max%20Length:**%2010,000%20(configurable)",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "83a38a",
+        "hash": "0fe355a4",
+        "encoded": "-%20**Element%20Type:**%20Number%20(integers%20and%20floats)",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "83a38a",
+        "hash": "9e865e16",
+        "encoded": "-%20**Special%20Values:**%20Supports%20negative%20numbers,%20zero,%20and%20decimals",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "83a38a",
+        "hash": "5c465182",
+        "encoded": "-%20**Invalid%20Values:**%20%60null%60,%20%60undefined%60,%20%60NaN%60,%20%60Infinity%60,%20strings,%20objects",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "83a38a",
+        "hash": "ac17ccef",
+        "encoded": "###%20Algorithm%20Parameter",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "83a38a",
+        "hash": "20c4bcf4",
+        "encoded": "-%20**Required:**%20No",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "83a38a",
+        "hash": "10c3a4ee",
+        "encoded": "-%20**Type:**%20String",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "83a38a",
+        "hash": "ece9c2ac",
+        "encoded": "-%20**Valid%20Values:**%20%60quicksort%60,%20%60mergesort%60,%20%60bubblesort%60",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "83a38a",
+        "hash": "0e59fcac",
+        "encoded": "-%20**Default:**%20%60quicksort%60",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "83a38a",
+        "hash": "26167ece",
+        "encoded": "-%20**Case%20Sensitivity:**%20Case-insensitive",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "83a38a",
+        "hash": "282c6dfb",
+        "encoded": "###%20Order%20Parameter",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "83a38a",
+        "hash": "7fd49a00",
+        "encoded": "-%20**Required:**%20No",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "83a38a",
+        "hash": "72a3f1ec",
+        "encoded": "-%20**Type:**%20String",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "83a38a",
+        "hash": "308893fd",
+        "encoded": "-%20**Valid%20Values:**%20%60asc%60,%20%60desc%60,%20%60ascending%60,%20%60descending%60",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "83a38a",
+        "hash": "5e7eaa8a",
+        "encoded": "-%20**Default:**%20%60asc%60",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "83a38a",
+        "hash": "cb9e393c",
+        "encoded": "-%20**Case%20Sensitivity:**%20Case-insensitive",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "83a38a",
+        "hash": "4bb3e485",
+        "encoded": "##%20Algorithm%20Performance%20Characteristics",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "83a38a",
+        "hash": "da6583c7",
+        "encoded": "%7C%20Algorithm%20%7C%20Best%20Case%20%7C%20Average%20Case%20%7C%20Worst%20Case%20%7C%20Space%20Complexity%20%7C%20Stable%20%7C",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "83a38a",
+        "hash": "90f496e0",
+        "encoded": "%7C-----------%7C-----------%7C--------------%7C------------%7C------------------%7C--------%7C",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "83a38a",
+        "hash": "1c7a837d",
+        "encoded": "%7C%20Quicksort%20%7C%20O(n%20log%20n)%20%7C%20O(n%20log%20n)%20%7C%20O(n%C2%B2)%20%7C%20O(log%20n)%20%7C%20No%20%7C",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "83a38a",
+        "hash": "4ac16c80",
+        "encoded": "%7C%20Mergesort%20%7C%20O(n%20log%20n)%20%7C%20O(n%20log%20n)%20%7C%20O(n%20log%20n)%20%7C%20O(n)%20%7C%20Yes%20%7C",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "83a38a",
+        "hash": "bbed0176",
+        "encoded": "%7C%20Bubblesort%20%7C%20O(n)%20%7C%20O(n%C2%B2)%20%7C%20O(n%C2%B2)%20%7C%20O(1)%20%7C%20Yes%20%7C",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "83a38a",
+        "hash": "e2305bd7",
+        "encoded": "**Recommendations:**",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "83a38a",
+        "hash": "0a74df95",
+        "encoded": "-%20**Quicksort:**%20Best%20for%20general-purpose%20sorting,%20fastest%20average%20performance",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "83a38a",
+        "hash": "9c0003ab",
+        "encoded": "-%20**Mergesort:**%20Best%20for%20stable%20sorting%20and%20guaranteed%20O(n%20log%20n)%20performance",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "83a38a",
+        "hash": "c01c0e95",
+        "encoded": "-%20**Bubblesort:**%20Educational%20purposes%20only,%20not%20recommended%20for%20large%20datasets",
+        "prevChunkIds": []
+      },
+      "281": {
+        "chunkId": "83a38a",
+        "hash": "bd40ca66",
+        "encoded": "##%20Testing%20Examples",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "83a38a",
+        "hash": "abdc2f23",
+        "encoded": "###%20Quick%20Test%20Script",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "83a38a",
+        "hash": "f5a85bb5",
+        "encoded": "Create%20a%20file%20%60test-api.sh%60:",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "83a38a",
+        "hash": "c8998464",
+        "encoded": "%60%60%60bash",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "83a38a",
+        "hash": "91d3e33a",
+        "encoded": "#!/bin/bash",
+        "prevChunkIds": []
+      },
+      "289": {
+        "chunkId": "83a38a",
+        "hash": "2718df00",
+        "encoded": "echo%20%22Testing%20NumberSort%20API...%22",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "83a38a",
+        "hash": "52ab6d55",
+        "encoded": "echo%20%22========================%22",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "83a38a",
+        "hash": "0727e844",
+        "encoded": "#%20Test%20health%20endpoint",
+        "prevChunkIds": []
+      },
+      "293": {
+        "chunkId": "83a38a",
+        "hash": "83b901e6",
+        "encoded": "echo%20%221.%20Testing%20Health%20Endpoint:%22",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "83a38a",
+        "hash": "843ea9f5",
+        "encoded": "curl%20-s%20http://localhost:3000/health%20%7C%20jq%20.",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "83a38a",
+        "hash": "ff98295b",
+        "encoded": "echo%20%22%22",
+        "prevChunkIds": []
+      },
+      "297": {
+        "chunkId": "83a38a",
+        "hash": "71bc7e7a",
+        "encoded": "#%20Test%20API%20info",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "83a38a",
+        "hash": "1300802f",
+        "encoded": "echo%20%222.%20Testing%20API%20Info:%22",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "83a38a",
+        "hash": "cadb5556",
+        "encoded": "curl%20-s%20http://localhost:3000/api%20%7C%20jq%20.",
+        "prevChunkIds": []
+      },
+      "300": {
+        "chunkId": "83a38a",
+        "hash": "09cb216c",
+        "encoded": "echo%20%22%22",
+        "prevChunkIds": []
+      },
+      "302": {
+        "chunkId": "83a38a",
+        "hash": "050c92bb",
+        "encoded": "#%20Test%20basic%20sorting",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "83a38a",
+        "hash": "b78e9008",
+        "encoded": "echo%20%223.%20Testing%20Basic%20Sorting:%22",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "83a38a",
+        "hash": "cd442b73",
+        "encoded": "curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20%5C",
+        "prevChunkIds": []
+      },
+      "305": {
+        "chunkId": "83a38a",
+        "hash": "2b4460d8",
+        "encoded": "-H%20%22Content-Type:%20application/json%22%20%5C",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "83a38a",
+        "hash": "d2348011",
+        "encoded": "-d%20'%7B%22numbers%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D%7D'%20%7C%20jq%20.",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "83a38a",
+        "hash": "aa622ecc",
+        "encoded": "echo%20%22%22",
+        "prevChunkIds": []
+      },
+      "309": {
+        "chunkId": "83a38a",
+        "hash": "349f2c80",
+        "encoded": "#%20Test%20with%20different%20algorithm",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "83a38a",
+        "hash": "312ec12c",
+        "encoded": "echo%20%224.%20Testing%20Mergesort:%22",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "83a38a",
+        "hash": "b94665fc",
+        "encoded": "curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20%5C",
+        "prevChunkIds": []
+      },
+      "312": {
+        "chunkId": "83a38a",
+        "hash": "4fd5eca0",
+        "encoded": "-H%20%22Content-Type:%20application/json%22%20%5C",
+        "prevChunkIds": []
+      },
+      "313": {
+        "chunkId": "83a38a",
+        "hash": "540dea49",
+        "encoded": "-d%20'%7B%22numbers%22:%20%5B5,%202,%208,%201,%209%5D,%20%22algorithm%22:%20%22mergesort%22,%20%22order%22:%20%22desc%22%7D'%20%7C%20jq%20.",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "83a38a",
+        "hash": "0753cbf3",
+        "encoded": "echo%20%22%22",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "83a38a",
+        "hash": "1385ebb8",
+        "encoded": "echo%20%22All%20tests%20completed!%22",
+        "prevChunkIds": []
+      },
+      "317": {
+        "chunkId": "83a38a",
+        "hash": "2a3f3cab",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "83a38a",
+        "hash": "455fc666",
+        "encoded": "Run%20with:%20%60chmod%20+x%20test-api.sh%20&&%20./test-api.sh%60",
+        "prevChunkIds": []
+      },
+      "321": {
+        "chunkId": "83a38a",
+        "hash": "dc950582",
+        "encoded": "###%20Postman%20Collection",
+        "prevChunkIds": []
+      },
+      "322": {
+        "chunkId": "83a38a",
+        "hash": "9600e366",
+        "encoded": "Import%20this%20JSON%20into%20Postman:",
+        "prevChunkIds": []
+      },
+      "324": {
+        "chunkId": "83a38a",
+        "hash": "2c6b1898",
+        "encoded": "%60%60%60json",
+        "prevChunkIds": []
+      },
+      "325": {
+        "chunkId": "83a38a",
+        "hash": "9cb040a8",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "326": {
+        "chunkId": "83a38a",
+        "hash": "acf3edd8",
+        "encoded": "%22info%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "327": {
+        "chunkId": "83a38a",
+        "hash": "a3f07557",
+        "encoded": "%22name%22:%20%22NumberSort%20API%22,",
+        "prevChunkIds": []
+      },
+      "328": {
+        "chunkId": "83a38a",
+        "hash": "e0b8232a",
+        "encoded": "%22description%22:%20%22Collection%20for%20testing%20NumberSort%20Application%20endpoints%22",
+        "prevChunkIds": []
+      },
+      "329": {
+        "chunkId": "83a38a",
+        "hash": "901a0c99",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "330": {
+        "chunkId": "83a38a",
+        "hash": "ee011a55",
+        "encoded": "%22item%22:%20%5B",
+        "prevChunkIds": []
+      },
+      "331": {
+        "chunkId": "83a38a",
+        "hash": "2d13f3a2",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "332": {
+        "chunkId": "83a38a",
+        "hash": "eaca0744",
+        "encoded": "%22name%22:%20%22Health%20Check%22,",
+        "prevChunkIds": []
+      },
+      "333": {
+        "chunkId": "83a38a",
+        "hash": "50b184c1",
+        "encoded": "%22request%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "334": {
+        "chunkId": "83a38a",
+        "hash": "dbacf26c",
+        "encoded": "%22method%22:%20%22GET%22,",
+        "prevChunkIds": []
+      },
+      "335": {
+        "chunkId": "83a38a",
+        "hash": "8eecac49",
+        "encoded": "%22header%22:%20%5B%5D,",
+        "prevChunkIds": []
+      },
+      "336": {
+        "chunkId": "83a38a",
+        "hash": "2e44c930",
+        "encoded": "%22url%22:%20%22http://localhost:3000/health%22",
+        "prevChunkIds": []
+      },
+      "337": {
+        "chunkId": "83a38a",
+        "hash": "3ce50952",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "83a38a",
+        "hash": "0dce7895",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "339": {
+        "chunkId": "83a38a",
+        "hash": "c5d4436b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "340": {
+        "chunkId": "83a38a",
+        "hash": "27305231",
+        "encoded": "%22name%22:%20%22API%20Information%22,",
+        "prevChunkIds": []
+      },
+      "341": {
+        "chunkId": "83a38a",
+        "hash": "e2a69d0b",
+        "encoded": "%22request%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "342": {
+        "chunkId": "83a38a",
+        "hash": "57dc9d7e",
+        "encoded": "%22method%22:%20%22GET%22,",
+        "prevChunkIds": []
+      },
+      "343": {
+        "chunkId": "83a38a",
+        "hash": "c630fd5a",
+        "encoded": "%22header%22:%20%5B%5D,",
+        "prevChunkIds": []
+      },
+      "344": {
+        "chunkId": "83a38a",
+        "hash": "ccd0e2ce",
+        "encoded": "%22url%22:%20%22http://localhost:3000/api%22",
+        "prevChunkIds": []
+      },
+      "345": {
+        "chunkId": "83a38a",
+        "hash": "992696b4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "346": {
+        "chunkId": "83a38a",
+        "hash": "7d3a88dd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "347": {
+        "chunkId": "83a38a",
+        "hash": "8a53098b",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "348": {
+        "chunkId": "83a38a",
+        "hash": "20219bc6",
+        "encoded": "%22name%22:%20%22Sort%20Numbers%20-%20Basic%22,",
+        "prevChunkIds": []
+      },
+      "349": {
+        "chunkId": "83a38a",
+        "hash": "c4ea7e28",
+        "encoded": "%22request%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "350": {
+        "chunkId": "83a38a",
+        "hash": "c0482655",
+        "encoded": "%22method%22:%20%22POST%22,",
+        "prevChunkIds": []
+      },
+      "351": {
+        "chunkId": "83a38a",
+        "hash": "f88260a7",
+        "encoded": "%22header%22:%20%5B",
+        "prevChunkIds": []
+      },
+      "352": {
+        "chunkId": "83a38a",
+        "hash": "c1c74f27",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "353": {
+        "chunkId": "83a38a",
+        "hash": "276d72ed",
+        "encoded": "%22key%22:%20%22Content-Type%22,",
+        "prevChunkIds": []
+      },
+      "354": {
+        "chunkId": "83a38a",
+        "hash": "6f11451c",
+        "encoded": "%22value%22:%20%22application/json%22",
+        "prevChunkIds": []
+      },
+      "355": {
+        "chunkId": "83a38a",
+        "hash": "a3fee69b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "356": {
+        "chunkId": "83a38a",
+        "hash": "4f4f33c1",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "357": {
+        "chunkId": "83a38a",
+        "hash": "4aaad2ff",
+        "encoded": "%22body%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "358": {
+        "chunkId": "83a38a",
+        "hash": "ac6d659f",
+        "encoded": "%22mode%22:%20%22raw%22,",
+        "prevChunkIds": []
+      },
+      "359": {
+        "chunkId": "83a38a",
+        "hash": "291feb1c",
+        "encoded": "%22raw%22:%20%22%7B%5Cn%20%20%5C%22numbers%5C%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D%5Cn%7D%22",
+        "prevChunkIds": []
+      },
+      "360": {
+        "chunkId": "83a38a",
+        "hash": "35919f94",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "361": {
+        "chunkId": "83a38a",
+        "hash": "dbeacd91",
+        "encoded": "%22url%22:%20%22http://localhost:3000/api/sort%22",
+        "prevChunkIds": []
+      },
+      "362": {
+        "chunkId": "83a38a",
+        "hash": "6841e645",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "363": {
+        "chunkId": "83a38a",
+        "hash": "dd3c18d1",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "364": {
+        "chunkId": "83a38a",
+        "hash": "82205cdf",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "365": {
+        "chunkId": "83a38a",
+        "hash": "c3dbd2e5",
+        "encoded": "%22name%22:%20%22Sort%20Numbers%20-%20Mergesort%20Descending%22,",
+        "prevChunkIds": []
+      },
+      "366": {
+        "chunkId": "83a38a",
+        "hash": "88ed70a5",
+        "encoded": "%22request%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "367": {
+        "chunkId": "83a38a",
+        "hash": "08235a9d",
+        "encoded": "%22method%22:%20%22POST%22,",
+        "prevChunkIds": []
+      },
+      "368": {
+        "chunkId": "83a38a",
+        "hash": "a38ae1ff",
+        "encoded": "%22header%22:%20%5B",
+        "prevChunkIds": []
+      },
+      "369": {
+        "chunkId": "83a38a",
+        "hash": "6ce7dcf7",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "370": {
+        "chunkId": "83a38a",
+        "hash": "ac4377a3",
+        "encoded": "%22key%22:%20%22Content-Type%22,",
+        "prevChunkIds": []
+      },
+      "371": {
+        "chunkId": "83a38a",
+        "hash": "7f4cd005",
+        "encoded": "%22value%22:%20%22application/json%22",
+        "prevChunkIds": []
+      },
+      "372": {
+        "chunkId": "83a38a",
+        "hash": "17de4d93",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "373": {
+        "chunkId": "83a38a",
+        "hash": "2a283355",
+        "encoded": "%5D,",
+        "prevChunkIds": []
+      },
+      "374": {
+        "chunkId": "83a38a",
+        "hash": "233300e8",
+        "encoded": "%22body%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "375": {
+        "chunkId": "83a38a",
+        "hash": "5a42c269",
+        "encoded": "%22mode%22:%20%22raw%22,",
+        "prevChunkIds": []
+      },
+      "376": {
+        "chunkId": "83a38a",
+        "hash": "786ecd06",
+        "encoded": "%22raw%22:%20%22%7B%5Cn%20%20%5C%22numbers%5C%22:%20%5B5,%202,%208,%201,%209%5D,%5Cn%20%20%5C%22algorithm%5C%22:%20%5C%22mergesort%5C%22,%5Cn%20%20%5C%22order%5C%22:%20%5C%22desc%5C%22%5Cn%7D%22",
+        "prevChunkIds": []
+      },
+      "377": {
+        "chunkId": "83a38a",
+        "hash": "c24ee25d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "378": {
+        "chunkId": "83a38a",
+        "hash": "a9c61f84",
+        "encoded": "%22url%22:%20%22http://localhost:3000/api/sort%22",
+        "prevChunkIds": []
+      },
+      "379": {
+        "chunkId": "83a38a",
+        "hash": "44c3a508",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "380": {
+        "chunkId": "83a38a",
+        "hash": "c9c33bb8",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "381": {
+        "chunkId": "83a38a",
+        "hash": "6a90f1c7",
+        "encoded": "%5D",
+        "prevChunkIds": []
+      },
+      "382": {
+        "chunkId": "83a38a",
+        "hash": "ecce4d1d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "383": {
+        "chunkId": "83a38a",
+        "hash": "65d39c7a",
+        "encoded": "%60%60%60",
+        "prevChunkIds": []
+      },
+      "385": {
+        "chunkId": "83a38a",
+        "hash": "44cbffc9",
+        "encoded": "##%20Troubleshooting",
+        "prevChunkIds": []
+      },
+      "387": {
+        "chunkId": "83a38a",
+        "hash": "ae092ca2",
+        "encoded": "###%20Application%20Not%20Starting",
+        "prevChunkIds": []
+      },
+      "388": {
+        "chunkId": "83a38a",
+        "hash": "fbacc5ea",
+        "encoded": "1.%20Check%20if%20port%203000%20is%20available:%20%60lsof%20-i%20:3000%60",
+        "prevChunkIds": []
+      },
+      "389": {
+        "chunkId": "83a38a",
+        "hash": "533b5f72",
+        "encoded": "2.%20Verify%20Node.js%20version:%20%60node%20--version%60%20(requires%20v14+)",
+        "prevChunkIds": []
+      },
+      "390": {
+        "chunkId": "83a38a",
+        "hash": "ddf52462",
+        "encoded": "3.%20Install%20dependencies:%20%60npm%20install%60",
+        "prevChunkIds": []
+      },
+      "391": {
+        "chunkId": "83a38a",
+        "hash": "4dc35a7b",
+        "encoded": "4.%20Check%20application%20logs%20for%20errors",
+        "prevChunkIds": []
+      },
+      "393": {
+        "chunkId": "83a38a",
+        "hash": "87df249c",
+        "encoded": "###%20Connection%20Refused",
+        "prevChunkIds": []
+      },
+      "394": {
+        "chunkId": "83a38a",
+        "hash": "1ca49f0c",
+        "encoded": "1.%20Ensure%20the%20application%20is%20running:%20%60npm%20start%60",
+        "prevChunkIds": []
+      },
+      "395": {
+        "chunkId": "83a38a",
+        "hash": "f29b76c4",
+        "encoded": "2.%20Check%20if%20the%20server%20is%20listening:%20%60netstat%20-an%20%7C%20grep%203000%60",
+        "prevChunkIds": []
+      },
+      "396": {
+        "chunkId": "83a38a",
+        "hash": "f28aaa73",
+        "encoded": "3.%20Verify%20firewall%20settings",
+        "prevChunkIds": []
+      },
+      "398": {
+        "chunkId": "83a38a",
+        "hash": "36d7f709",
+        "encoded": "###%20Invalid%20JSON%20Responses",
+        "prevChunkIds": []
+      },
+      "399": {
+        "chunkId": "83a38a",
+        "hash": "8d55da8c",
+        "encoded": "1.%20Ensure%20Content-Type%20header%20is%20set%20to%20%60application/json%60",
+        "prevChunkIds": []
+      },
+      "400": {
+        "chunkId": "83a38a",
+        "hash": "acc963a6",
+        "encoded": "2.%20Validate%20JSON%20syntax%20using%20a%20JSON%20validator",
+        "prevChunkIds": []
+      },
+      "401": {
+        "chunkId": "83a38a",
+        "hash": "e267919c",
+        "encoded": "3.%20Check%20for%20trailing%20commas%20or%20invalid%20characters",
+        "prevChunkIds": []
+      },
+      "403": {
+        "chunkId": "83a38a",
+        "hash": "b22f5e9e",
+        "encoded": "###%20Performance%20Issues",
+        "prevChunkIds": []
+      },
+      "404": {
+        "chunkId": "83a38a",
+        "hash": "41060e53",
+        "encoded": "-%20Use%20quicksort%20for%20large%20datasets%20(%3E%201000%20elements)",
+        "prevChunkIds": []
+      },
+      "405": {
+        "chunkId": "83a38a",
+        "hash": "1a3e564a",
+        "encoded": "-%20Avoid%20bubblesort%20for%20arrays%20larger%20than%20100%20elements",
+        "prevChunkIds": []
+      },
+      "406": {
+        "chunkId": "83a38a",
+        "hash": "d40a54f3",
+        "encoded": "-%20Monitor%20memory%20usage%20with%20the%20%60/health%60%20endpoint",
+        "prevChunkIds": []
+      },
+      "408": {
+        "chunkId": "83a38a",
+        "hash": "aa6ea8ad",
+        "encoded": "##%20Support",
+        "prevChunkIds": []
+      },
+      "410": {
+        "chunkId": "83a38a",
+        "hash": "cbc0c66d",
+        "encoded": "For%20issues%20or%20questions:",
+        "prevChunkIds": []
+      },
+      "411": {
+        "chunkId": "83a38a",
+        "hash": "5cb0e85c",
+        "encoded": "-%20Check%20the%20application%20logs",
+        "prevChunkIds": []
+      },
+      "412": {
+        "chunkId": "83a38a",
+        "hash": "c04fdade",
+        "encoded": "-%20Use%20the%20%60/health%60%20endpoint%20to%20verify%20system%20status",
+        "prevChunkIds": []
+      },
+      "413": {
+        "chunkId": "83a38a",
+        "hash": "405afa08",
+        "encoded": "-%20Review%20this%20documentation%20for%20proper%20request%20formats",
+        "prevChunkIds": []
+      },
+      "414": {
+        "chunkId": "83a38a",
+        "hash": "bd946315",
+        "encoded": "-%20Contact:%20Publicis%20Sapient%20Development%20Team",
+        "prevChunkIds": []
+      },
+      "416": {
+        "chunkId": "83a38a",
+        "hash": "46fde612",
+        "encoded": "---",
+        "prevChunkIds": []
+      },
+      "418": {
+        "chunkId": "83a38a",
+        "hash": "a5ace3bd",
+        "encoded": "**Last%20Updated:**%20February%2010,%202026",
+        "prevChunkIds": []
+      },
+      "419": {
+        "chunkId": "83a38a",
+        "hash": "a2e4ec91",
+        "encoded": "**API%20Version:**%201.0.0",
+        "prevChunkIds": []
+      },
+      "420": {
+        "chunkId": "83a38a",
+        "hash": "d0ccb280",
+        "encoded": "**Documentation%20Version:**%201.0.0",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

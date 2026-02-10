@@ -1,0 +1,615 @@
+{
+  "Users/haroppal1/Local_Projects/NumberSort/index.js": {
+    "filename": "index.js",
+    "path": "Users/haroppal1/Local_Projects/NumberSort/index.js",
+    "version": "1.1",
+    "chunks": {
+      "914139": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770711968,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentEditTool",
+        "hash": "b860fcfd",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "a46b1a": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770711968,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentEditTool",
+        "hash": "ebfb5a88",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "87e57b": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770711968,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentEditTool",
+        "hash": "5fb0589b",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "2755bc": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770712542,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentEditTool",
+        "hash": "c1360aa3",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "73f95a": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770712542,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentEditTool",
+        "hash": "5bdb49a7",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "24": {
+        "chunkId": "87e57b",
+        "hash": "1dae2f39",
+        "encoded": "//%20Create%20Express%20application",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "87e57b",
+        "hash": "5b33a8c4",
+        "encoded": "await%20this.createExpressApp();",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "87e57b",
+        "hash": "7a927440",
+        "encoded": "//%20Start%20server",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "87e57b",
+        "hash": "e037e373",
+        "encoded": "await%20this.startServer();",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "2755bc",
+        "hash": "d337a016",
+        "encoded": "//%20Serve%20static%20files%20from%20public%20directory",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "2755bc",
+        "hash": "aa2b52c0",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "2755bc",
+        "hash": "aa2407a3",
+        "encoded": "const%20publicPath%20=%20path.join(__dirname,%20'public');",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "2755bc",
+        "hash": "ac800abf",
+        "encoded": "console.log(%60Setting%20up%20static%20file%20serving%20from:%20$%7BpublicPath%7D%60);",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "2755bc",
+        "hash": "79040986",
+        "encoded": "this.app.use(express.static(publicPath,%20%7B",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "2755bc",
+        "hash": "df3c0c2d",
+        "encoded": "maxAge:%20'1d',%20//%20Cache%20static%20files%20for%201%20day",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "2755bc",
+        "hash": "1b462062",
+        "encoded": "etag:%20true,",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "2755bc",
+        "hash": "c9ee92a4",
+        "encoded": "lastModified:%20true,",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "2755bc",
+        "hash": "c8c88b5f",
+        "encoded": "index:%20false%20//%20Disable%20automatic%20index.html%20serving%20to%20handle%20it%20manually",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "2755bc",
+        "hash": "94046080",
+        "encoded": "%7D));",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "914139",
+        "hash": "c05af470",
+        "encoded": "this.app.use(express.json(%7B%20limit:%20'10mb'%20%7D));",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "914139",
+        "hash": "eea26cd0",
+        "encoded": "this.app.use(express.urlencoded(%7B%20extended:%20true%20%7D));",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "914139",
+        "hash": "ee7b791e",
+        "encoded": "//%20Serve%20static%20files%20from%20public%20directory",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "914139",
+        "hash": "55f97b33",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "914139",
+        "hash": "10c22300",
+        "encoded": "const%20publicPath%20=%20path.join(__dirname,%20'public');",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "914139",
+        "hash": "be0f689a",
+        "encoded": "this.app.use(express.static(publicPath,%20%7B",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "914139",
+        "hash": "a7d09c3b",
+        "encoded": "maxAge:%20'1d',%20//%20Cache%20static%20files%20for%201%20day",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "914139",
+        "hash": "25f9e2f3",
+        "encoded": "etag:%20true,",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "914139",
+        "hash": "21486552",
+        "encoded": "lastModified:%20true",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "914139",
+        "hash": "314dcdeb",
+        "encoded": "%7D));",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "914139",
+        "hash": "cccb23f0",
+        "encoded": "//%20Security%20headers",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "914139",
+        "hash": "6b73d057",
+        "encoded": "this.app.use((req,%20res,%20next)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "914139",
+        "hash": "981355b0",
+        "encoded": "res.setHeader('X-Content-Type-Options',%20'nosniff');",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "914139",
+        "hash": "5b5d011d",
+        "encoded": "res.setHeader('X-Frame-Options',%20'DENY');",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "914139",
+        "hash": "a74a03e1",
+        "encoded": "res.setHeader('X-XSS-Protection',%20'1;%20mode=block');",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "914139",
+        "hash": "bdee3d37",
+        "encoded": "res.setHeader('X-Powered-By',%20'Slingshot/Publicis%20Sapient');",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "914139",
+        "hash": "8a053e8e",
+        "encoded": "next();",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "914139",
+        "hash": "8a83ede4",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "73f95a",
+        "hash": "5d3b98a6",
+        "encoded": "//%20Root%20endpoint%20-%20serve%20web%20interface%20or%20API%20info%20based%20on%20Accept%20header",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "73f95a",
+        "hash": "d7b024dd",
+        "encoded": "this.app.get('/',%20(req,%20res)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "73f95a",
+        "hash": "795fafb5",
+        "encoded": "const%20acceptsHtml%20=%20req.headers.accept%20&&%20req.headers.accept.includes('text/html');",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "73f95a",
+        "hash": "2974d9eb",
+        "encoded": "if%20(acceptsHtml)%20%7B",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "73f95a",
+        "hash": "e50ba47f",
+        "encoded": "//%20Serve%20the%20web%20interface",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "73f95a",
+        "hash": "7c91835f",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "73f95a",
+        "hash": "bac72af7",
+        "encoded": "const%20indexPath%20=%20path.join(__dirname,%20'public',%20'index.html');",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "73f95a",
+        "hash": "331c4541",
+        "encoded": "console.log(%60Serving%20HTML%20file%20from:%20$%7BindexPath%7D%60);",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "73f95a",
+        "hash": "de1fcc40",
+        "encoded": "res.sendFile(indexPath,%20(err)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "73f95a",
+        "hash": "4b773f99",
+        "encoded": "if%20(err)%20%7B",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "73f95a",
+        "hash": "07839cbf",
+        "encoded": "console.error('Error%20serving%20index.html:',%20err);",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "73f95a",
+        "hash": "9a94130a",
+        "encoded": "res.status(500).json(%7B",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "73f95a",
+        "hash": "a6a8f06e",
+        "encoded": "error:%20'Failed%20to%20serve%20web%20interface',",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "73f95a",
+        "hash": "dd4a779f",
+        "encoded": "message:%20err.message,",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "73f95a",
+        "hash": "bbf24979",
+        "encoded": "timestamp:%20new%20Date().toISOString()",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "73f95a",
+        "hash": "f9d6f133",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "73f95a",
+        "hash": "c1055582",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "73f95a",
+        "hash": "0901f992",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "73f95a",
+        "hash": "d48d00c3",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "73f95a",
+        "hash": "7fbcd174",
+        "encoded": "//%20Serve%20API%20information%20for%20programmatic%20access",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "73f95a",
+        "hash": "9a69882b",
+        "encoded": "res.json(%7B",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "73f95a",
+        "hash": "02cbc708",
+        "encoded": "message:%20'NumberSort%20Application%20-%20Powered%20by%20Slingshot',",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "73f95a",
+        "hash": "36a4a170",
+        "encoded": "author:%20'Publicis%20Sapient',",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "73f95a",
+        "hash": "30ad4be3",
+        "encoded": "version:%20config.app.version,",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "73f95a",
+        "hash": "7405540d",
+        "encoded": "endpoints:%20%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "73f95a",
+        "hash": "6ba8f6bf",
+        "encoded": "health:%20'/health',",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "73f95a",
+        "hash": "4ef22dee",
+        "encoded": "api:%20'/api',",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "73f95a",
+        "hash": "c4edee7d",
+        "encoded": "sort:%20'/api/sort',",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "73f95a",
+        "hash": "95279b60",
+        "encoded": "web:%20'/%20(with%20Accept:%20text/html%20header)'",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "73f95a",
+        "hash": "74c6d0ff",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "73f95a",
+        "hash": "0d5bbe9a",
+        "encoded": "timestamp:%20new%20Date().toISOString()",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "73f95a",
+        "hash": "bd5f57a4",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "73f95a",
+        "hash": "f787a6d1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "73f95a",
+        "hash": "2f343238",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "a46b1a",
+        "hash": "598cba2e",
+        "encoded": "//%20Root%20endpoint%20-%20serve%20web%20interface%20or%20API%20info%20based%20on%20Accept%20header",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "a46b1a",
+        "hash": "0c2cef7e",
+        "encoded": "this.app.get('/',%20(req,%20res)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "a46b1a",
+        "hash": "367f8b9f",
+        "encoded": "const%20acceptsHtml%20=%20req.headers.accept%20&&%20req.headers.accept.includes('text/html');",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "a46b1a",
+        "hash": "c0f49d5a",
+        "encoded": "if%20(acceptsHtml)%20%7B",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "a46b1a",
+        "hash": "dce0d21f",
+        "encoded": "//%20Serve%20the%20web%20interface",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "a46b1a",
+        "hash": "0d1ee10f",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "a46b1a",
+        "hash": "fecddd4c",
+        "encoded": "res.sendFile(path.join(__dirname,%20'public',%20'index.html'));",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "a46b1a",
+        "hash": "2405e3b4",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "a46b1a",
+        "hash": "1edfab8c",
+        "encoded": "//%20Serve%20API%20information%20for%20programmatic%20access",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "a46b1a",
+        "hash": "034dccc7",
+        "encoded": "res.json(%7B",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "a46b1a",
+        "hash": "668b6c13",
+        "encoded": "message:%20'NumberSort%20Application%20-%20Powered%20by%20Slingshot',",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "a46b1a",
+        "hash": "f7334b0f",
+        "encoded": "author:%20'Publicis%20Sapient',",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "a46b1a",
+        "hash": "f7d01469",
+        "encoded": "version:%20config.app.version,",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "a46b1a",
+        "hash": "39a6d831",
+        "encoded": "endpoints:%20%7B",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "a46b1a",
+        "hash": "3758b839",
+        "encoded": "health:%20'/health',",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "a46b1a",
+        "hash": "fbee5ca6",
+        "encoded": "api:%20'/api',",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "a46b1a",
+        "hash": "77968750",
+        "encoded": "sort:%20'/api/sort',",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "a46b1a",
+        "hash": "8aa2982b",
+        "encoded": "web:%20'/%20(with%20Accept:%20text/html%20header)'",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "a46b1a",
+        "hash": "8e0e42d0",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "a46b1a",
+        "hash": "d2fc9727",
+        "encoded": "timestamp:%20new%20Date().toISOString()",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "a46b1a",
+        "hash": "0a41df0e",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "a46b1a",
+        "hash": "6f7f74d0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "a46b1a",
+        "hash": "fd2fe27f",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

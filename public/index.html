@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NumberSort Application - A utility for sorting numbers with various algorithms">
+    <title>NumberSort - Powered by Slingshot</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="./styles/main.css" as="style">
+    <link rel="preload" href="./scripts/app.js" as="script">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="./styles/main.css">
+    
+    <!-- Security headers -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    
+    <!-- Theme color for mobile browsers -->
+    <meta name="theme-color" content="#2563eb">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+</head>
+<body>
+    <!-- Skip to main content link for screen readers -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <h1 class="header__title">
+                <span class="header__logo">🎯</span>
+                NumberSort
+                <span class="header__subtitle">Powered by Slingshot</span>
+            </h1>
+            <nav class="header__nav" role="navigation" aria-label="Main navigation">
+                <button type="button" class="btn btn--secondary" id="health-check-btn" aria-describedby="health-status">
+                    <span class="btn__icon">❤️</span>
+                    Health Check
+                </button>
+                <div id="health-status" class="health-status" aria-live="polite"></div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Main content -->
+    <main id="main-content" class="main" role="main">
+        <div class="container">
+            <!-- Application status -->
+            <section class="status-section" aria-labelledby="status-heading">
+                <h2 id="status-heading" class="visually-hidden">Application Status</h2>
+                <div class="status-card" id="app-status" aria-live="polite">
+                    <div class="status-card__content">
+                        <span class="status-card__icon">⏳</span>
+                        <span class="status-card__text">Connecting to NumberSort API...</span>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sort form -->
+            <section class="sort-section" aria-labelledby="sort-heading">
+                <h2 id="sort-heading" class="sort-section__title">Sort Your Numbers</h2>
+                
+                <form class="sort-form" id="sort-form" novalidate>
+                    <!-- Numbers input -->
+                    <div class="form-group">
+                        <label for="numbers-input" class="form-label">
+                            Numbers to Sort
+                            <span class="form-label__required" aria-label="required">*</span>
+                        </label>
+                        <textarea 
+                            id="numbers-input" 
+                            class="form-input form-input--textarea" 
+                            placeholder="Enter numbers separated by commas (e.g., 64, 34, 25, 12, 22, 11, 90)"
+                            rows="3"
+                            required
+                            aria-describedby="numbers-help numbers-error"
+                        ></textarea>
+                        <div id="numbers-help" class="form-help">
+                            Enter numbers separated by commas. Decimals are supported.
+                        </div>
+                        <div id="numbers-error" class="form-error" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- Algorithm selection -->
+                    <div class="form-group">
+                        <fieldset class="form-fieldset">
+                            <legend class="form-legend">Sorting Algorithm</legend>
+                            <div class="radio-group">
+                                <div class="radio-item">
+                                    <input 
+                                        type="radio" 
+                                        id="quicksort" 
+                                        name="algorithm" 
+                                        value="quicksort" 
+                                        class="radio-input" 
+                                        checked
+                                        aria-describedby="quicksort-desc"
+                                    >
+                                    <label for="quicksort" class="radio-label">
+                                        Quick Sort
+                                        <span id="quicksort-desc" class="radio-description">
+                                            Fast divide-and-conquer algorithm (O(n log n) average)
+                                        </span>
+                                    </label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input 
+                                        type="radio" 
+                                        id="mergesort" 
+                                        name="algorithm" 
+                                        value="mergesort" 
+                                        class="radio-input"
+                                        aria-describedby="mergesort-desc"
+                                    >
+                                    <label for="mergesort" class="radio-label">
+                                        Merge Sort
+                                        <span id="mergesort-desc" class="radio-description">
+                                            Stable divide-and-conquer algorithm (O(n log n) guaranteed)
+                                        </span>
+                                    </label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input 
+                                        type="radio" 
+                                        id="bubblesort" 
+                                        name="algorithm" 
+                                        value="bubblesort" 
+                                        class="radio-input"
+                                        aria-describedby="bubblesort-desc"
+                                    >
+                                    <label for="bubblesort" class="radio-label">
+                                        Bubble Sort
+                                        <span id="bubblesort-desc" class="radio-description">
+                                            Simple comparison-based algorithm (O(n²) complexity)
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </fieldset>
+                    </div>
+                    
+                    <!-- Sort order -->
+                    <div class="form-group">
+                        <fieldset class="form-fieldset">
+                            <legend class="form-legend">Sort Order</legend>
+                            <div class="radio-group radio-group--inline">
+                                <div class="radio-item">
+                                    <input 
+                                        type="radio" 
+                                        id="asc" 
+                                        name="order" 
+                                        value="asc" 
+                                        class="radio-input" 
+                                        checked
+                                    >
+                                    <label for="asc" class="radio-label">
+                                        <span class="radio-icon">📈</span>
+                                        Ascending (Low to High)
+                                    </label>
+                                </div>
+                                
+                                <div class="radio-item">
+                                    <input 
+                                        type="radio" 
+                                        id="desc" 
+                                        name="order" 
+                                        value="desc" 
+                                        class="radio-input"
+                                    >
+                                    <label for="desc" class="radio-label">
+                                        <span class="radio-icon">📉</span>
+                                        Descending (High to Low)
+                                    </label>
+                                </div>
+                            </div>
+                        </fieldset>
+                    </div>
+                    
+                    <!-- Submit button -->
+                    <div class="form-group">
+                        <button type="submit" class="btn btn--primary btn--large" id="sort-btn">
+                            <span class="btn__icon">🔄</span>
+                            <span class="btn__text">Sort Numbers</span>
+                            <span class="btn__loading" aria-hidden="true">⏳</span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+            
+            <!-- Results section -->
+            <section class="results-section" aria-labelledby="results-heading" id="results-section" style="display: none;">
+                <h2 id="results-heading" class="results-section__title">Sorting Results</h2>
+                
+                <div class="results-grid">
+                    <!-- Input numbers -->
+                    <div class="result-card">
+                        <h3 class="result-card__title">
+                            <span class="result-card__icon">📥</span>
+                            Input Numbers
+                        </h3>
+                        <div class="result-card__content">
+                            <div class="numbers-display" id="input-numbers" aria-label="Input numbers"></div>
+                            <div class="result-meta">
+                                <span class="result-meta__item">Count: <span id="input-count">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sorted numbers -->
+                    <div class="result-card result-card--primary">
+                        <h3 class="result-card__title">
+                            <span class="result-card__icon">📤</span>
+                            Sorted Numbers
+                        </h3>
+                        <div class="result-card__content">
+                            <div class="numbers-display" id="output-numbers" aria-label="Sorted numbers"></div>
+                            <div class="result-meta">
+                                <span class="result-meta__item">Algorithm: <span id="used-algorithm"></span></span>
+                                <span class="result-meta__item">Order: <span id="used-order"></span></span>
+                                <span class="result-meta__item">Time: <span id="processing-time"></span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Actions -->
+                <div class="results-actions">
+                    <button type="button" class="btn btn--secondary" id="copy-results-btn">
+                        <span class="btn__icon">📋</span>
+                        Copy Results
+                    </button>
+                    <button type="button" class="btn btn--secondary" id="clear-results-btn">
+                        <span class="btn__icon">🗑️</span>
+                        Clear Results
+                    </button>
+                    <button type="button" class="btn btn--secondary" id="sort-again-btn">
+                        <span class="btn__icon">🔄</span>
+                        Sort Again
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__text">
+                    NumberSort Application © 2024 - Powered by 
+                    <strong>Slingshot Framework</strong> by 
+                    <strong>Publicis Sapient</strong>
+                </p>
+                <div class="footer__links">
+                    <button type="button" class="footer__link" id="api-info-btn">
+                        API Info
+                    </button>
+                    <span class="footer__separator">|</span>
+                    <button type="button" class="footer__link" id="about-btn">
+                        About
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Loading overlay -->
+    <div class="loading-overlay" id="loading-overlay" aria-hidden="true">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p class="loading-text">Processing your request...</p>
+        </div>
+    </div>
+    
+    <!-- Toast notifications -->
+    <div class="toast-container" id="toast-container" aria-live="assertive" aria-atomic="true"></div>
+    
+    <!-- Modal dialogs -->
+    <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+        <div class="modal" role="dialog" aria-labelledby="modal-title" aria-describedby="modal-description">
+            <div class="modal__header">
+                <h3 class="modal__title" id="modal-title"></h3>
+                <button type="button" class="modal__close" id="modal-close" aria-label="Close dialog">
+                    <span aria-hidden="true">×</span>
+                </button>
+            </div>
+            <div class="modal__body">
+                <div id="modal-description"></div>
+            </div>
+            <div class="modal__footer">
+                <button type="button" class="btn btn--secondary" id="modal-cancel">Cancel</button>
+                <button type="button" class="btn btn--primary" id="modal-confirm">OK</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="./scripts/api.js"></script>
+    <script src="./scripts/ui.js"></script>
+    <script src="./scripts/app.js"></script>
+    
+    <!-- Service Worker registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>

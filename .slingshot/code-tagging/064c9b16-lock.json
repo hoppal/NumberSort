@@ -1,0 +1,43 @@
+{
+  "Users/haroppal1/Local_Projects/NumberSort/package.json": {
+    "filename": "package.json",
+    "path": "Users/haroppal1/Local_Projects/NumberSort/package.json",
+    "version": "1.1",
+    "chunks": {
+      "af5ee2": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708848,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentEditTool",
+        "hash": "830ab0f7",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "31": {
+        "chunkId": "af5ee2",
+        "hash": "a1460305",
+        "encoded": "%22dependencies%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "af5ee2",
+        "hash": "eb4b7cd5",
+        "encoded": "%22express%22:%20%22%5E4.18.2%22",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "af5ee2",
+        "hash": "7b74a9c4",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

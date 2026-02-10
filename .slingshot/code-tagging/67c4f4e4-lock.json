@@ -1,0 +1,1387 @@
+{
+  "slingshot.config.js": {
+    "filename": "slingshot.config.js",
+    "path": "slingshot.config.js",
+    "version": "1.1",
+    "chunks": {
+      "8f1149": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708848,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "69505f1d",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "8f1149",
+        "hash": "cfa4ee1f",
+        "encoded": "const%20fs%20=%20require('fs');",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "8f1149",
+        "hash": "f4634505",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "8f1149",
+        "hash": "62512d72",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "8f1149",
+        "hash": "f7975a90",
+        "encoded": "*%20Slingshot%20Framework%20Configuration",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "8f1149",
+        "hash": "6e1707b1",
+        "encoded": "*%20A%20lightweight%20configuration%20and%20initialization%20framework",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "8f1149",
+        "hash": "03e3d1ea",
+        "encoded": "*%20Created%20by%20Publicis%20Sapient",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "8f1149",
+        "hash": "0ae79b2f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "8f1149",
+        "hash": "859fc8a8",
+        "encoded": "class%20SlingshotConfig%20%7B",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "8f1149",
+        "hash": "ce7e654f",
+        "encoded": "constructor()%20%7B",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "8f1149",
+        "hash": "f22bd02d",
+        "encoded": "this.config%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "8f1149",
+        "hash": "ff9859d1",
+        "encoded": "app:%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "8f1149",
+        "hash": "07129162",
+        "encoded": "name:%20'Slingshot%20App',",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "8f1149",
+        "hash": "bc304921",
+        "encoded": "version:%20'1.0.0',",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "8f1149",
+        "hash": "ef992046",
+        "encoded": "description:%20'Application%20powered%20by%20Slingshot%20Framework',",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "8f1149",
+        "hash": "c1ed24a6",
+        "encoded": "environment:%20process.env.NODE_ENV%20%7C%7C%20'development',",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "8f1149",
+        "hash": "fe3e6fc4",
+        "encoded": "author:%20'Publicis%20Sapient'",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "8f1149",
+        "hash": "220c9b6d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "8f1149",
+        "hash": "44c511b3",
+        "encoded": "server:%20%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "8f1149",
+        "hash": "48cd608f",
+        "encoded": "host:%20process.env.HOST%20%7C%7C%20'localhost',",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "8f1149",
+        "hash": "1758e832",
+        "encoded": "port:%20parseInt(process.env.PORT)%20%7C%7C%203000,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "8f1149",
+        "hash": "f242b0de",
+        "encoded": "timeout:%20parseInt(process.env.SERVER_TIMEOUT)%20%7C%7C%2030000",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "8f1149",
+        "hash": "6d666e52",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "8f1149",
+        "hash": "f50ef6be",
+        "encoded": "security:%20%7B",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "8f1149",
+        "hash": "b5e1e9b7",
+        "encoded": "jwtSecret:%20process.env.JWT_SECRET%20%7C%7C%20'slingshot-default-secret-change-in-production',",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "8f1149",
+        "hash": "3db7f8d3",
+        "encoded": "bcryptRounds:%20parseInt(process.env.BCRYPT_ROUNDS)%20%7C%7C%2012,",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "8f1149",
+        "hash": "6c2449b9",
+        "encoded": "rateLimitWindow:%20parseInt(process.env.RATE_LIMIT_WINDOW)%20%7C%7C%20900000,%20//%2015%20minutes",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "8f1149",
+        "hash": "18e3ec7d",
+        "encoded": "rateLimitMax:%20parseInt(process.env.RATE_LIMIT_MAX)%20%7C%7C%20100",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "8f1149",
+        "hash": "da01a3bd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "8f1149",
+        "hash": "def4b17b",
+        "encoded": "database:%20%7B",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "8f1149",
+        "hash": "44e05dd6",
+        "encoded": "url:%20process.env.DATABASE_URL%20%7C%7C%20'mongodb://localhost:27017/slingshot',",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "8f1149",
+        "hash": "c4d47d73",
+        "encoded": "options:%20%7B",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "8f1149",
+        "hash": "f0dcf827",
+        "encoded": "useNewUrlParser:%20true,",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "8f1149",
+        "hash": "1c146d66",
+        "encoded": "useUnifiedTopology:%20true",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "8f1149",
+        "hash": "b8d59d8e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "8f1149",
+        "hash": "da1b69e9",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "8f1149",
+        "hash": "5f527235",
+        "encoded": "cache:%20%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "8f1149",
+        "hash": "de44acfc",
+        "encoded": "redis:%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "8f1149",
+        "hash": "9e9903d7",
+        "encoded": "host:%20process.env.REDIS_HOST%20%7C%7C%20'localhost',",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "8f1149",
+        "hash": "77444fcd",
+        "encoded": "port:%20parseInt(process.env.REDIS_PORT)%20%7C%7C%206379,",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "8f1149",
+        "hash": "fe1ba1b6",
+        "encoded": "password:%20process.env.REDIS_PASSWORD%20%7C%7C%20null",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "8f1149",
+        "hash": "98f83ab6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "8f1149",
+        "hash": "81d4c2f1",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "8f1149",
+        "hash": "f973d2ce",
+        "encoded": "logging:%20%7B",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "8f1149",
+        "hash": "67533b92",
+        "encoded": "level:%20process.env.LOG_LEVEL%20%7C%7C%20'info',",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "8f1149",
+        "hash": "dcdfb2db",
+        "encoded": "file:%20process.env.LOG_FILE%20%7C%7C%20'./logs/app.log',",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "8f1149",
+        "hash": "bff1aa2b",
+        "encoded": "maxSize:%20process.env.LOG_MAX_SIZE%20%7C%7C%20'10m',",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "8f1149",
+        "hash": "40ea0150",
+        "encoded": "maxFiles:%20parseInt(process.env.LOG_MAX_FILES)%20%7C%7C%205",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "8f1149",
+        "hash": "0b2d8d38",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "8f1149",
+        "hash": "a34f77fe",
+        "encoded": "monitoring:%20%7B",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "8f1149",
+        "hash": "6be8a0ff",
+        "encoded": "healthCheck:%20%7B",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "8f1149",
+        "hash": "4850878e",
+        "encoded": "enabled:%20process.env.HEALTH_CHECK_ENABLED%20!==%20'false',",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "8f1149",
+        "hash": "c021e6ad",
+        "encoded": "endpoint:%20process.env.HEALTH_CHECK_ENDPOINT%20%7C%7C%20'/health'",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "8f1149",
+        "hash": "0cbb9f72",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "8f1149",
+        "hash": "fc44479d",
+        "encoded": "metrics:%20%7B",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "8f1149",
+        "hash": "676fd25e",
+        "encoded": "enabled:%20process.env.METRICS_ENABLED%20===%20'true',",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "8f1149",
+        "hash": "7f793e38",
+        "encoded": "endpoint:%20process.env.METRICS_ENDPOINT%20%7C%7C%20'/metrics'",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "8f1149",
+        "hash": "a56419ed",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "8f1149",
+        "hash": "28cb6997",
+        "encoded": "prometheus:%20%7B",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "8f1149",
+        "hash": "f33ff2d1",
+        "encoded": "enabled:%20process.env.PROMETHEUS_ENABLED%20===%20'true',",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "8f1149",
+        "hash": "a7c32f38",
+        "encoded": "port:%20parseInt(process.env.PROMETHEUS_PORT)%20%7C%7C%209090",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "8f1149",
+        "hash": "92368879",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "8f1149",
+        "hash": "a740a3db",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "8f1149",
+        "hash": "1a556cdb",
+        "encoded": "cors:%20%7B",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "8f1149",
+        "hash": "739f08e1",
+        "encoded": "enabled:%20process.env.CORS_ENABLED%20!==%20'false',",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "8f1149",
+        "hash": "2a8b2bd0",
+        "encoded": "origin:%20process.env.CORS_ORIGIN%20?%20process.env.CORS_ORIGIN.split(',')%20:%20%5B'http://localhost:3000'%5D,",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "8f1149",
+        "hash": "f8ee1d11",
+        "encoded": "credentials:%20process.env.CORS_CREDENTIALS%20===%20'true'",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "8f1149",
+        "hash": "bf862585",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "8f1149",
+        "hash": "8e1a2c97",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "8f1149",
+        "hash": "90558229",
+        "encoded": "this.initialized%20=%20false;",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "8f1149",
+        "hash": "c1591051",
+        "encoded": "this.startTime%20=%20null;",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "8f1149",
+        "hash": "ae47b750",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "8f1149",
+        "hash": "ab853a99",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "8f1149",
+        "hash": "017cfdbd",
+        "encoded": "*%20Initialize%20the%20Slingshot%20framework",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "8f1149",
+        "hash": "c4c316cf",
+        "encoded": "*%20@param%20%7BObject%7D%20customConfig%20-%20Custom%20configuration%20to%20merge",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "8f1149",
+        "hash": "1069c94d",
+        "encoded": "*%20@returns%20%7BPromise%3Cvoid%3E%7D",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "8f1149",
+        "hash": "9de63012",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "8f1149",
+        "hash": "4f198f09",
+        "encoded": "async%20initialize(customConfig%20=%20%7B%7D)%20%7B",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "8f1149",
+        "hash": "af248ae8",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "8f1149",
+        "hash": "b8bebc08",
+        "encoded": "console.log('%F0%9F%9A%80%20Initializing%20Slingshot%20Framework...');",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "8f1149",
+        "hash": "81e92da6",
+        "encoded": "//%20Merge%20custom%20configuration",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "8f1149",
+        "hash": "fb528413",
+        "encoded": "this.config%20=%20this.deepMerge(this.config,%20customConfig);",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "8f1149",
+        "hash": "b5d43786",
+        "encoded": "//%20Validate%20configuration",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "8f1149",
+        "hash": "5d3c493b",
+        "encoded": "this.validateConfig();",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "8f1149",
+        "hash": "e4bf55ea",
+        "encoded": "//%20Create%20necessary%20directories",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "8f1149",
+        "hash": "86e16a71",
+        "encoded": "await%20this.createDirectories();",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "8f1149",
+        "hash": "49dbca72",
+        "encoded": "//%20Initialize%20logging",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "8f1149",
+        "hash": "f751987c",
+        "encoded": "await%20this.initializeLogging();",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "8f1149",
+        "hash": "c52a57e1",
+        "encoded": "//%20Initialize%20database%20(if%20configured)",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "8f1149",
+        "hash": "fdfb25dc",
+        "encoded": "await%20this.initializeDatabase();",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "8f1149",
+        "hash": "777a9d11",
+        "encoded": "//%20Initialize%20cache%20(if%20configured)",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "8f1149",
+        "hash": "e1fb5361",
+        "encoded": "await%20this.initializeCache();",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "8f1149",
+        "hash": "a0d30699",
+        "encoded": "this.initialized%20=%20true;",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "8f1149",
+        "hash": "887a5cc9",
+        "encoded": "this.startTime%20=%20new%20Date();",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "8f1149",
+        "hash": "b6a90c2c",
+        "encoded": "console.log('%E2%9C%85%20Slingshot%20initialization%20complete');",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "8f1149",
+        "hash": "15c97ba8",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "8f1149",
+        "hash": "79730855",
+        "encoded": "console.error('%E2%9D%8C%20Slingshot%20initialization%20failed:',%20error.message);",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "8f1149",
+        "hash": "821ba881",
+        "encoded": "throw%20error;",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "8f1149",
+        "hash": "7e03f6ac",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "8f1149",
+        "hash": "a4ba47af",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "8f1149",
+        "hash": "132c099d",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "8f1149",
+        "hash": "a64c3547",
+        "encoded": "*%20Validate%20configuration",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "8f1149",
+        "hash": "72691e39",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "8f1149",
+        "hash": "48ebf16c",
+        "encoded": "validateConfig()%20%7B",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "8f1149",
+        "hash": "61d65ab8",
+        "encoded": "//%20Validate%20required%20fields",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "8f1149",
+        "hash": "b436b1fd",
+        "encoded": "if%20(!this.config.app.name)%20%7B",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "8f1149",
+        "hash": "f55e5f3b",
+        "encoded": "throw%20new%20Error('App%20name%20is%20required');",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "8f1149",
+        "hash": "beea77ea",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "8f1149",
+        "hash": "dcdb2437",
+        "encoded": "if%20(!this.config.server.port%20%7C%7C%20this.config.server.port%20%3C%201%20%7C%7C%20this.config.server.port%20%3E%2065535)%20%7B",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "8f1149",
+        "hash": "ad84cc36",
+        "encoded": "throw%20new%20Error('Valid%20server%20port%20is%20required%20(1-65535)');",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "8f1149",
+        "hash": "2bf02615",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "8f1149",
+        "hash": "fbdf54c6",
+        "encoded": "//%20Production%20security%20checks",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "8f1149",
+        "hash": "0740d917",
+        "encoded": "if%20(this.config.app.environment%20===%20'production')%20%7B",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "8f1149",
+        "hash": "2ff41fdd",
+        "encoded": "if%20(this.config.security.jwtSecret%20===%20'slingshot-default-secret-change-in-production')%20%7B",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "8f1149",
+        "hash": "a400d6f3",
+        "encoded": "console.warn('%E2%9A%A0%EF%B8%8F%20%20WARNING:%20Using%20default%20JWT%20secret%20in%20production!');",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "8f1149",
+        "hash": "ff6991dc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "8f1149",
+        "hash": "14fa0baa",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "8f1149",
+        "hash": "c1055582",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "8f1149",
+        "hash": "49dce303",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "8f1149",
+        "hash": "44f56142",
+        "encoded": "*%20Create%20necessary%20directories",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "8f1149",
+        "hash": "fcf56963",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "8f1149",
+        "hash": "32cb1507",
+        "encoded": "async%20createDirectories()%20%7B",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "8f1149",
+        "hash": "f22df0aa",
+        "encoded": "const%20directories%20=%20%5B",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "8f1149",
+        "hash": "3b800607",
+        "encoded": "'./logs',",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "8f1149",
+        "hash": "37bec7f0",
+        "encoded": "'./tmp',",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "8f1149",
+        "hash": "f7fb8412",
+        "encoded": "'./uploads'",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "8f1149",
+        "hash": "bad25a3a",
+        "encoded": "%5D;",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "8f1149",
+        "hash": "c11503c0",
+        "encoded": "for%20(const%20dir%20of%20directories)%20%7B",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "8f1149",
+        "hash": "c8faa2a2",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "8f1149",
+        "hash": "6d604b54",
+        "encoded": "if%20(!fs.existsSync(dir))%20%7B",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "8f1149",
+        "hash": "879eea3b",
+        "encoded": "fs.mkdirSync(dir,%20%7B%20recursive:%20true%20%7D);",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "8f1149",
+        "hash": "4da317fd",
+        "encoded": "console.log(%60%F0%9F%93%81%20Created%20directory:%20$%7Bdir%7D%60);",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "8f1149",
+        "hash": "a6adb000",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "8f1149",
+        "hash": "9e3c09eb",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "8f1149",
+        "hash": "f02cee5d",
+        "encoded": "console.warn(%60%E2%9A%A0%EF%B8%8F%20%20Could%20not%20create%20directory%20$%7Bdir%7D:%60,%20error.message);",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "8f1149",
+        "hash": "5a35ac4c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "8f1149",
+        "hash": "bbf48fdf",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "8f1149",
+        "hash": "1dd7a3a6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "8f1149",
+        "hash": "aed0816d",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "8f1149",
+        "hash": "9deefb71",
+        "encoded": "*%20Initialize%20logging%20system",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "8f1149",
+        "hash": "e0a6d8ff",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "8f1149",
+        "hash": "8f0e7e1c",
+        "encoded": "async%20initializeLogging()%20%7B",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "8f1149",
+        "hash": "5e2f01ca",
+        "encoded": "console.log('%F0%9F%93%9D%20Initializing%20logging%20system...');",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "8f1149",
+        "hash": "513fe4ee",
+        "encoded": "//%20Basic%20logging%20setup%20-%20can%20be%20extended%20with%20winston,%20bunyan,%20etc.",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "8f1149",
+        "hash": "54b23df6",
+        "encoded": "console.log('%E2%9C%85%20Logging%20system%20initialized');",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "8f1149",
+        "hash": "9f3096f5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "8f1149",
+        "hash": "64006543",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "8f1149",
+        "hash": "336c0050",
+        "encoded": "*%20Initialize%20database%20connection",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "8f1149",
+        "hash": "d57e8703",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "8f1149",
+        "hash": "f133b4e7",
+        "encoded": "async%20initializeDatabase()%20%7B",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "8f1149",
+        "hash": "82816086",
+        "encoded": "if%20(this.config.database.url%20&&%20this.config.database.url%20!==%20'mongodb://localhost:27017/slingshot')%20%7B",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "8f1149",
+        "hash": "8dee99c8",
+        "encoded": "console.log('%F0%9F%97%84%EF%B8%8F%20%20Initializing%20database%20connection...');",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "8f1149",
+        "hash": "f30db373",
+        "encoded": "//%20Database%20initialization%20logic%20here",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "8f1149",
+        "hash": "b8a64db2",
+        "encoded": "console.log('%E2%9C%85%20Database%20connection%20initialized');",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "8f1149",
+        "hash": "6577ae4e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "8f1149",
+        "hash": "2107d871",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "8f1149",
+        "hash": "d69cec1a",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "8f1149",
+        "hash": "936ec525",
+        "encoded": "*%20Initialize%20cache%20system",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "8f1149",
+        "hash": "c46a5480",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "8f1149",
+        "hash": "8790b4b2",
+        "encoded": "async%20initializeCache()%20%7B",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "8f1149",
+        "hash": "8eb63d0e",
+        "encoded": "if%20(this.config.cache.redis.host%20!==%20'localhost'%20%7C%7C%20process.env.REDIS_ENABLED%20===%20'true')%20%7B",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "8f1149",
+        "hash": "02329029",
+        "encoded": "console.log('%F0%9F%94%84%20Initializing%20cache%20system...');",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "8f1149",
+        "hash": "2561b698",
+        "encoded": "//%20Cache%20initialization%20logic%20here",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "8f1149",
+        "hash": "2068d3c5",
+        "encoded": "console.log('%E2%9C%85%20Cache%20system%20initialized');",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "8f1149",
+        "hash": "98787a28",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "8f1149",
+        "hash": "b1bdb938",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "8f1149",
+        "hash": "07d81c5e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "8f1149",
+        "hash": "b6d3ef7a",
+        "encoded": "*%20Deep%20merge%20two%20objects",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "8f1149",
+        "hash": "c9edd820",
+        "encoded": "*%20@param%20%7BObject%7D%20target%20-%20Target%20object",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "8f1149",
+        "hash": "3a8d1ab7",
+        "encoded": "*%20@param%20%7BObject%7D%20source%20-%20Source%20object",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "8f1149",
+        "hash": "8b81c50a",
+        "encoded": "*%20@returns%20%7BObject%7D%20-%20Merged%20object",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "8f1149",
+        "hash": "c28912ce",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "8f1149",
+        "hash": "8f421f6a",
+        "encoded": "deepMerge(target,%20source)%20%7B",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "8f1149",
+        "hash": "0ded53b9",
+        "encoded": "const%20result%20=%20%7B%20...target%20%7D;",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "8f1149",
+        "hash": "3845ed20",
+        "encoded": "for%20(const%20key%20in%20source)%20%7B",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "8f1149",
+        "hash": "87b0670b",
+        "encoded": "if%20(source%5Bkey%5D%20&&%20typeof%20source%5Bkey%5D%20===%20'object'%20&&%20!Array.isArray(source%5Bkey%5D))%20%7B",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "8f1149",
+        "hash": "233cbea8",
+        "encoded": "result%5Bkey%5D%20=%20this.deepMerge(result%5Bkey%5D%20%7C%7C%20%7B%7D,%20source%5Bkey%5D);",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "8f1149",
+        "hash": "27efe956",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "8f1149",
+        "hash": "8ec907f2",
+        "encoded": "result%5Bkey%5D%20=%20source%5Bkey%5D;",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "8f1149",
+        "hash": "5c0d681d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "8f1149",
+        "hash": "521bae97",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "8f1149",
+        "hash": "a3dd42c0",
+        "encoded": "return%20result;",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "8f1149",
+        "hash": "bfce87e8",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "8f1149",
+        "hash": "940053f5",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "8f1149",
+        "hash": "6d47f3dc",
+        "encoded": "*%20Get%20current%20configuration",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "8f1149",
+        "hash": "04163346",
+        "encoded": "*%20@returns%20%7BObject%7D%20-%20Current%20configuration",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "8f1149",
+        "hash": "be394072",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "8f1149",
+        "hash": "c0c984e1",
+        "encoded": "getConfig()%20%7B",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "8f1149",
+        "hash": "29135cbe",
+        "encoded": "return%20this.config;",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "8f1149",
+        "hash": "8e01390a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "8f1149",
+        "hash": "c46c00ca",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "8f1149",
+        "hash": "937c08f3",
+        "encoded": "*%20Get%20framework%20information",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "8f1149",
+        "hash": "8e1af8d3",
+        "encoded": "*%20@returns%20%7BObject%7D%20-%20Framework%20info",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "8f1149",
+        "hash": "124cd375",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "8f1149",
+        "hash": "9d1f0212",
+        "encoded": "getInfo()%20%7B",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "8f1149",
+        "hash": "7f77ee94",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "8f1149",
+        "hash": "388853b4",
+        "encoded": "name:%20'Slingshot%20Framework',",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "8f1149",
+        "hash": "39a5c2e4",
+        "encoded": "version:%20'1.0.0',",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "8f1149",
+        "hash": "fa06831b",
+        "encoded": "author:%20'Publicis%20Sapient',",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "8f1149",
+        "hash": "8fb95db1",
+        "encoded": "initialized:%20this.initialized,",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "8f1149",
+        "hash": "57db433c",
+        "encoded": "uptime:%20this.startTime%20?%20Math.floor((new%20Date()%20-%20this.startTime)%20/%201000)%20:%200,",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "8f1149",
+        "hash": "ce08d22c",
+        "encoded": "environment:%20this.config.app.environment",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "8f1149",
+        "hash": "0d13a71e",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "8f1149",
+        "hash": "30e86338",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "8f1149",
+        "hash": "124e8f08",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "8f1149",
+        "hash": "1b8c5cf9",
+        "encoded": "*%20Get%20public%20configuration%20(without%20sensitive%20data)",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "8f1149",
+        "hash": "622959f2",
+        "encoded": "*%20@returns%20%7BObject%7D%20-%20Public%20configuration",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "8f1149",
+        "hash": "1fd08830",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "8f1149",
+        "hash": "685d99f2",
+        "encoded": "getPublicConfig()%20%7B",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "8f1149",
+        "hash": "3a41b292",
+        "encoded": "const%20publicConfig%20=%20%7B%20...this.config%20%7D;",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "8f1149",
+        "hash": "1b2639b4",
+        "encoded": "//%20Remove%20sensitive%20information",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "8f1149",
+        "hash": "e636dd32",
+        "encoded": "delete%20publicConfig.security.jwtSecret;",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "8f1149",
+        "hash": "388e249f",
+        "encoded": "delete%20publicConfig.database.url;",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "8f1149",
+        "hash": "70519bc8",
+        "encoded": "delete%20publicConfig.cache.redis.password;",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "8f1149",
+        "hash": "eb6249e4",
+        "encoded": "return%20publicConfig;",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "8f1149",
+        "hash": "606d46a9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "8f1149",
+        "hash": "9beb1094",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "8f1149",
+        "hash": "57d8a592",
+        "encoded": "*%20Check%20if%20framework%20is%20initialized",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "8f1149",
+        "hash": "c1b95fc1",
+        "encoded": "*%20@returns%20%7Bboolean%7D%20-%20Initialization%20status",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "8f1149",
+        "hash": "15c67643",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "8f1149",
+        "hash": "7d8d968d",
+        "encoded": "isInitialized()%20%7B",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "8f1149",
+        "hash": "14cd8afc",
+        "encoded": "return%20this.initialized;",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "8f1149",
+        "hash": "8381033a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "8f1149",
+        "hash": "69fb85ba",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "8f1149",
+        "hash": "93f9b802",
+        "encoded": "//%20Create%20singleton%20instance",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "8f1149",
+        "hash": "3bb654fb",
+        "encoded": "const%20slingshotConfig%20=%20new%20SlingshotConfig();",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "8f1149",
+        "hash": "d5b24e2b",
+        "encoded": "//%20Export%20the%20instance",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "8f1149",
+        "hash": "48e33cc1",
+        "encoded": "module.exports%20=%20slingshotConfig;",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "test-api.sh": {
+    "filename": "test-api.sh",
+    "path": "test-api.sh",
+    "version": "1.1",
+    "chunks": {
+      "a5f360": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770709585,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "7c474599",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "a5f360",
+        "hash": "acb0f876",
+        "encoded": "#!/bin/bash",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "a5f360",
+        "hash": "9abc1ea2",
+        "encoded": "#%20NumberSort%20API%20Testing%20Script",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "a5f360",
+        "hash": "102ffffa",
+        "encoded": "#%20This%20script%20tests%20all%20endpoints%20and%20validates%20responses",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "a5f360",
+        "hash": "ba7e4e01",
+        "encoded": "echo%20%22%F0%9F%A7%AA%20Testing%20NumberSort%20API...%22",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "a5f360",
+        "hash": "b305593d",
+        "encoded": "echo%20%22============================%22",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "a5f360",
+        "hash": "15997413",
+        "encoded": "echo%20%22%22",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "a5f360",
+        "hash": "ad6914b6",
+        "encoded": "#%20Colors%20for%20output",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "a5f360",
+        "hash": "76b02f8e",
+        "encoded": "GREEN='%5C033%5B0;32m'",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "a5f360",
+        "hash": "41fc2add",
+        "encoded": "RED='%5C033%5B0;31m'",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "a5f360",
+        "hash": "e09aa856",
+        "encoded": "YELLOW='%5C033%5B1;33m'",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "a5f360",
+        "hash": "6cd02cfb",
+        "encoded": "BLUE='%5C033%5B0;34m'",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "a5f360",
+        "hash": "83b6f263",
+        "encoded": "NC='%5C033%5B0m'%20#%20No%20Color",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "a5f360",
+        "hash": "64469bd9",
+        "encoded": "#%20Test%20counter",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "a5f360",
+        "hash": "22975ba9",
+        "encoded": "TEST_COUNT=0",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "a5f360",
+        "hash": "ee1d8d06",
+        "encoded": "PASS_COUNT=0",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "a5f360",
+        "hash": "56d47609",
+        "encoded": "FAIL_COUNT=0",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "a5f360",
+        "hash": "d373d42f",
+        "encoded": "#%20Function%20to%20run%20test%20and%20check%20result",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "a5f360",
+        "hash": "a0453fcd",
+        "encoded": "run_test()%20%7B",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "a5f360",
+        "hash": "d45d0146",
+        "encoded": "local%20test_name=%22$1%22",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "a5f360",
+        "hash": "6127c8ec",
+        "encoded": "local%20command=%22$2%22",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "a5f360",
+        "hash": "7c17c397",
+        "encoded": "local%20expected_pattern=%22$3%22",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "a5f360",
+        "hash": "06bb8e64",
+        "encoded": "TEST_COUNT=$((TEST_COUNT%20+%201))",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "a5f360",
+        "hash": "150338fd",
+        "encoded": "echo%20-e%20%22$%7BBLUE%7DTest%20$TEST_COUNT:%20$test_name$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "a5f360",
+        "hash": "8415084c",
+        "encoded": "echo%20%22Command:%20$command%22",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "a5f360",
+        "hash": "3035bca9",
+        "encoded": "response=$(eval%20%22$command%22)",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "a5f360",
+        "hash": "2fdd415f",
+        "encoded": "echo%20%22Response:%20$response%22",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "a5f360",
+        "hash": "72ec62a6",
+        "encoded": "if%20echo%20%22$response%22%20%7C%20grep%20-q%20%22$expected_pattern%22;%20then",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "a5f360",
+        "hash": "7df239c3",
+        "encoded": "echo%20-e%20%22$%7BGREEN%7D%E2%9C%85%20PASS$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "a5f360",
+        "hash": "e4bad093",
+        "encoded": "PASS_COUNT=$((PASS_COUNT%20+%201))",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "a5f360",
+        "hash": "d4de0a9f",
+        "encoded": "else",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "a5f360",
+        "hash": "1e961870",
+        "encoded": "echo%20-e%20%22$%7BRED%7D%E2%9D%8C%20FAIL%20-%20Expected%20pattern%20'$expected_pattern'%20not%20found$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "a5f360",
+        "hash": "30c55ae0",
+        "encoded": "FAIL_COUNT=$((FAIL_COUNT%20+%201))",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "a5f360",
+        "hash": "5fc33557",
+        "encoded": "fi",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "a5f360",
+        "hash": "6aa2489a",
+        "encoded": "echo%20%22%22",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "a5f360",
+        "hash": "5663967b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "a5f360",
+        "hash": "fc72f237",
+        "encoded": "#%20Test%201:%20Health%20endpoint",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "a5f360",
+        "hash": "dafcf788",
+        "encoded": "run_test%20%22Health%20Check%20Endpoint%22%20%5C",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "a5f360",
+        "hash": "9c4589cb",
+        "encoded": "%22curl%20-s%20http://localhost:3000/health%22%20%5C",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "a5f360",
+        "hash": "1a8199ab",
+        "encoded": "'%22status%22:%22UP%22'",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "a5f360",
+        "hash": "543cac5c",
+        "encoded": "#%20Test%202:%20API%20information%20endpoint",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "a5f360",
+        "hash": "2ed2b3cd",
+        "encoded": "run_test%20%22API%20Information%20Endpoint%22%20%5C",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "a5f360",
+        "hash": "310f6e15",
+        "encoded": "%22curl%20-s%20http://localhost:3000/api%22%20%5C",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "a5f360",
+        "hash": "737856a3",
+        "encoded": "'%22message%22:%22NumberSort%20API%22'",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "a5f360",
+        "hash": "1886c3d0",
+        "encoded": "#%20Test%203:%20Root%20endpoint",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "a5f360",
+        "hash": "fdea973d",
+        "encoded": "run_test%20%22Root%20Endpoint%22%20%5C",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "a5f360",
+        "hash": "39aa79ea",
+        "encoded": "%22curl%20-s%20http://localhost:3000/%22%20%5C",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "a5f360",
+        "hash": "1423a5bf",
+        "encoded": "'%22message%22:%22NumberSort%20Application%20-%20Powered%20by%20Slingshot%22'",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "a5f360",
+        "hash": "2c65b446",
+        "encoded": "#%20Test%204:%20Basic%20sorting%20(default%20quicksort,%20ascending)",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "a5f360",
+        "hash": "775b220c",
+        "encoded": "run_test%20%22Basic%20Sorting%20-%20Quicksort%20Ascending%22%20%5C",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "a5f360",
+        "hash": "47fa40ed",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B64,%2034,%2025,%2012,%2022,%2011,%2090%5D%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "a5f360",
+        "hash": "6dd47f34",
+        "encoded": "'%22output%22:%5C%5B11,12,22,25,34,64,90%5C%5D'",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "a5f360",
+        "hash": "06d240f8",
+        "encoded": "#%20Test%205:%20Mergesort%20descending",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "a5f360",
+        "hash": "73bef23f",
+        "encoded": "run_test%20%22Mergesort%20Descending%22%20%5C",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "a5f360",
+        "hash": "409fd973",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B5,%202,%208,%201,%209%5D,%20%5C%22algorithm%5C%22:%20%5C%22mergesort%5C%22,%20%5C%22order%5C%22:%20%5C%22desc%5C%22%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "a5f360",
+        "hash": "b7131602",
+        "encoded": "'%22output%22:%5C%5B9,8,5,2,1%5C%5D'",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "a5f360",
+        "hash": "378cb6a3",
+        "encoded": "#%20Test%206:%20Bubblesort%20with%20negative%20numbers",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "a5f360",
+        "hash": "d5d78a4c",
+        "encoded": "run_test%20%22Bubblesort%20with%20Negative%20Numbers%22%20%5C",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "a5f360",
+        "hash": "35f154eb",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B-5,%200,%2042,%20-12,%207,%20100,%20-3%5D,%20%5C%22algorithm%5C%22:%20%5C%22bubblesort%5C%22,%20%5C%22order%5C%22:%20%5C%22asc%5C%22%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "a5f360",
+        "hash": "d97229e5",
+        "encoded": "'%22output%22:%5C%5B-12,-5,-3,0,7,42,100%5C%5D'",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "a5f360",
+        "hash": "16069d0a",
+        "encoded": "#%20Test%207:%20Error%20handling%20-%20empty%20request",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "a5f360",
+        "hash": "e1ca297c",
+        "encoded": "run_test%20%22Error%20Handling%20-%20Empty%20Request%22%20%5C",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "a5f360",
+        "hash": "4426547b",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "a5f360",
+        "hash": "67fd110e",
+        "encoded": "'%22error%22'",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "a5f360",
+        "hash": "750ee99b",
+        "encoded": "#%20Test%208:%20Error%20handling%20-%20invalid%20algorithm",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "a5f360",
+        "hash": "fc5abfcf",
+        "encoded": "run_test%20%22Error%20Handling%20-%20Invalid%20Algorithm%22%20%5C",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "a5f360",
+        "hash": "95cda0e4",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B1,%202,%203%5D,%20%5C%22algorithm%5C%22:%20%5C%22invalidalgorithm%5C%22%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "a5f360",
+        "hash": "8f3f611b",
+        "encoded": "'%22error%22'",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "a5f360",
+        "hash": "b1f4c1bc",
+        "encoded": "#%20Test%209:%20Error%20handling%20-%20404%20endpoint",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "a5f360",
+        "hash": "b6878939",
+        "encoded": "run_test%20%22Error%20Handling%20-%20404%20Not%20Found%22%20%5C",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "a5f360",
+        "hash": "c377e919",
+        "encoded": "%22curl%20-s%20http://localhost:3000/nonexistent%22%20%5C",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "a5f360",
+        "hash": "6e95223d",
+        "encoded": "'%22error%22:%22Not%20Found%22'",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "a5f360",
+        "hash": "150263cd",
+        "encoded": "#%20Test%2010:%20Large%20array%20sorting",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "a5f360",
+        "hash": "9fbf5d01",
+        "encoded": "run_test%20%22Large%20Array%20Sorting%22%20%5C",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "a5f360",
+        "hash": "c85a776e",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B100,%2050,%2075,%2025,%2090,%2010,%2080,%2030,%2070,%2040,%2060,%2020,%2085,%2015,%2095,%205%5D%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "a5f360",
+        "hash": "ccf41714",
+        "encoded": "'%22count%22:16'",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "a5f360",
+        "hash": "aba3655a",
+        "encoded": "#%20Test%2011:%20Single%20number%20array",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "a5f360",
+        "hash": "e0be7c4a",
+        "encoded": "run_test%20%22Single%20Number%20Array%22%20%5C",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "a5f360",
+        "hash": "99f348d0",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B42%5D%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "a5f360",
+        "hash": "e9169925",
+        "encoded": "'%22output%22:%5C%5B42%5C%5D'",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "a5f360",
+        "hash": "82cb91e2",
+        "encoded": "#%20Test%2012:%20Decimal%20numbers",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "a5f360",
+        "hash": "5ea6a973",
+        "encoded": "run_test%20%22Decimal%20Numbers%20Sorting%22%20%5C",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "a5f360",
+        "hash": "dd1cceb3",
+        "encoded": "%22curl%20-s%20-X%20POST%20http://localhost:3000/api/sort%20-H%20'Content-Type:%20application/json'%20-d%20'%7B%5C%22numbers%5C%22:%20%5B3.14,%202.71,%201.41,%201.73%5D%7D'%22%20%5C",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "a5f360",
+        "hash": "17e7706f",
+        "encoded": "'%22output%22:%5C%5B1.41,1.73,2.71,3.14%5C%5D'",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "a5f360",
+        "hash": "641ef7d2",
+        "encoded": "echo%20%22============================%22",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "a5f360",
+        "hash": "51cbbd09",
+        "encoded": "echo%20-e%20%22$%7BBLUE%7D%F0%9F%93%8A%20Test%20Summary$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "a5f360",
+        "hash": "89649b73",
+        "encoded": "echo%20%22============================%22",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "a5f360",
+        "hash": "149c9ec5",
+        "encoded": "echo%20-e%20%22Total%20Tests:%20$%7BYELLOW%7D$TEST_COUNT$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "a5f360",
+        "hash": "1c870fb1",
+        "encoded": "echo%20-e%20%22Passed:%20$%7BGREEN%7D$PASS_COUNT$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "a5f360",
+        "hash": "42583758",
+        "encoded": "echo%20-e%20%22Failed:%20$%7BRED%7D$FAIL_COUNT$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "a5f360",
+        "hash": "bd3634c8",
+        "encoded": "if%20%5B%20$FAIL_COUNT%20-eq%200%20%5D;%20then",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "a5f360",
+        "hash": "3136bd3d",
+        "encoded": "echo%20-e%20%22$%7BGREEN%7D%F0%9F%8E%89%20All%20tests%20passed!$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "a5f360",
+        "hash": "e474d923",
+        "encoded": "exit%200",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "a5f360",
+        "hash": "973ad7be",
+        "encoded": "else",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "a5f360",
+        "hash": "312fcab5",
+        "encoded": "echo%20-e%20%22$%7BRED%7D%E2%9D%8C%20Some%20tests%20failed.%20Please%20check%20the%20API%20implementation.$%7BNC%7D%22",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "a5f360",
+        "hash": "e56d9756",
+        "encoded": "exit%201",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "a5f360",
+        "hash": "16d3e0fd",
+        "encoded": "fi",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

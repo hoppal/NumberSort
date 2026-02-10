@@ -1,0 +1,3021 @@
+{
+  "syntax-checker.js": {
+    "filename": "syntax-checker.js",
+    "path": "syntax-checker.js",
+    "version": "1.1",
+    "chunks": {
+      "353483": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770707733,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "2e90cc0e",
+        "messageId": "system_4c13d560-064e-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "845651": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708239,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "compareCode",
+        "hash": "0f77b81b",
+        "messageId": "system_1cff0a30-0651-11f1-99c0-a916ce38b180",
+        "codeBlockId": "system_1cff0a30-0651-11f1-99c0-a916ce38b180-Codeblock-4",
+        "isActive": true
+      },
+      "78780b": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770707009,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "insertCode",
+        "hash": "419ff668",
+        "messageId": "system_4c13d560-064e-11f1-99c0-a916ce38b180",
+        "codeBlockId": "system_4c13d560-064e-11f1-99c0-a916ce38b180-Codeblock-2",
+        "isActive": false
+      },
+      "2cf561": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770707733,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "17796a49",
+        "messageId": "system_cddc35a0-064f-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "0dc609": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708063,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "5f930902",
+        "messageId": "d2cd69f2-4a0d-4cb9-8603-3018a99330ce",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "8d61b8": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708063,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "0d98f6e9",
+        "messageId": "system_6b56b170-0650-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "2c48de": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708063,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "557eff1f",
+        "messageId": "system_6b56b170-0650-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": true
+      },
+      "d0f2d4": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708063,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "557eff1f",
+        "messageId": "system_6b56b170-0650-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "129fb2": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708063,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "7f7e4eb3",
+        "messageId": "system_1d6f2690-0650-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "604f6c": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708063,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "7f7e4eb3",
+        "messageId": "system_1d6f2690-0650-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": false
+      },
+      "74adfb": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708199,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "insertCode",
+        "hash": "b8d482c1",
+        "messageId": "system_1cff0a30-0651-11f1-99c0-a916ce38b180",
+        "codeBlockId": "system_1cff0a30-0651-11f1-99c0-a916ce38b180-Codeblock-1",
+        "isActive": true
+      },
+      "bd6954": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770708274,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "insertCode",
+        "hash": "6645cfb0",
+        "messageId": "system_800a43b0-0651-11f1-99c0-a916ce38b180",
+        "codeBlockId": "system_800a43b0-0651-11f1-99c0-a916ce38b180-Codeblock-1",
+        "isActive": true
+      }
+    },
+    "lines": {
+      "1": {
+        "chunkId": "2c48de",
+        "hash": "f4634505",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "2cf561",
+        "hash": "62512d72",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "4": {
+        "chunkId": "2c48de",
+        "hash": "7638a061",
+        "encoded": "*%20Syntax%20Checker%20Utility",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "2c48de",
+        "hash": "0a56b3d3",
+        "encoded": "*%20Identifies%20and%20reports%20JavaScript%20syntax%20errors%20in%20project%20files",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "2cf561",
+        "hash": "f2ad3d4c",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "7": {
+        "chunkId": "2c48de",
+        "hash": "f4a09e82",
+        "encoded": "class%20SyntaxChecker%20%7B",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "2cf561",
+        "hash": "42eaf4fa",
+        "encoded": "constructor()%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "9": {
+        "chunkId": "2c48de",
+        "hash": "92e06996",
+        "encoded": "this.errors%20=%20%5B%5D;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "2c48de",
+        "hash": "7b2a305f",
+        "encoded": "this.checkedFiles%20=%20%5B%5D;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "2cf561",
+        "hash": "e9a9f96c",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "13": {
+        "chunkId": "2cf561",
+        "hash": "9560f07e",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "14": {
+        "chunkId": "2c48de",
+        "hash": "5c5664f2",
+        "encoded": "*%20Check%20all%20JavaScript%20files%20in%20the%20project%20for%20syntax%20errors",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "2c48de",
+        "hash": "3caba92f",
+        "encoded": "*%20@param%20%7Bstring%7D%20directory%20-%20Directory%20to%20scan",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "2c48de",
+        "hash": "703af72f",
+        "encoded": "*%20@returns%20%7BPromise%3CObject%3E%7D%20-%20Scan%20results",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "2cf561",
+        "hash": "fc142b2b",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "18": {
+        "chunkId": "2c48de",
+        "hash": "13f735df",
+        "encoded": "async%20scanProject(directory%20=%20'.')%20%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "2c48de",
+        "hash": "32dfd560",
+        "encoded": "console.log('%F0%9F%94%8D%20Scanning%20project%20for%20syntax%20errors...%5Cn');",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "2cf561",
+        "hash": "e791df68",
+        "encoded": "try%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "22": {
+        "chunkId": "2c48de",
+        "hash": "166aeabc",
+        "encoded": "await%20this.scanDirectory(directory);",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "2c48de",
+        "hash": "b5fcfeee",
+        "encoded": "if%20(this.errors.length%20===%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "2c48de",
+        "hash": "43d13e1e",
+        "encoded": "console.log('%E2%9C%85%20No%20syntax%20errors%20found');",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "2c48de",
+        "hash": "3ce21ab7",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "2c48de",
+        "hash": "149e965a",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "2c48de",
+        "hash": "b6809360",
+        "encoded": "filesChecked:%20this.checkedFiles.length,",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "2c48de",
+        "hash": "4a5671fa",
+        "encoded": "errors:%20%5B%5D",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "2cf561",
+        "hash": "9e8c1e32",
+        "encoded": "%7D;",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "31": {
+        "chunkId": "2cf561",
+        "hash": "3d9bdc61",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "32": {
+        "chunkId": "2c48de",
+        "hash": "96ba9163",
+        "encoded": "console.log(%60%E2%9D%8C%20Found%20$%7Bthis.errors.length%7D%20syntax%20error(s):%60);",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "2c48de",
+        "hash": "477182b6",
+        "encoded": "this.errors.forEach((error,%20index)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "2c48de",
+        "hash": "cf10c591",
+        "encoded": "console.log(%60%5Cn$%7Bindex%20+%201%7D.%20$%7Berror.file%7D:%60);",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "2c48de",
+        "hash": "a9e5301c",
+        "encoded": "console.log(%60%20%20%20Error:%20$%7Berror.message%7D%60);",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "2c48de",
+        "hash": "82e90cfe",
+        "encoded": "console.log(%60%20%20%20Line:%20$%7Berror.line%20%7C%7C%20'Unknown'%7D%60);",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "2cf561",
+        "hash": "8e8ca0f5",
+        "encoded": "%7D);",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "39": {
+        "chunkId": "2c48de",
+        "hash": "1dc2b9ac",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "2c48de",
+        "hash": "ee25e362",
+        "encoded": "success:%20false,",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "2c48de",
+        "hash": "98a6ddac",
+        "encoded": "filesChecked:%20this.checkedFiles.length,",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "2c48de",
+        "hash": "bba8962e",
+        "encoded": "errors:%20this.errors",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "2cf561",
+        "hash": "ebf5e4a4",
+        "encoded": "%7D;",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "44": {
+        "chunkId": "2cf561",
+        "hash": "5046e502",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "45": {
+        "chunkId": "2cf561",
+        "hash": "94f1d69b",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "46": {
+        "chunkId": "2c48de",
+        "hash": "0d0a9467",
+        "encoded": "console.error('%E2%9D%8C%20Scan%20failed:',%20error.message);",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "2c48de",
+        "hash": "dd5673cd",
+        "encoded": "throw%20error;",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "2cf561",
+        "hash": "d90811a0",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "49": {
+        "chunkId": "2cf561",
+        "hash": "0b4804f7",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "51": {
+        "chunkId": "2cf561",
+        "hash": "09dfcb49",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "52": {
+        "chunkId": "2c48de",
+        "hash": "c7d20d9e",
+        "encoded": "*%20Recursively%20scan%20directory%20for%20JavaScript%20files",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "2c48de",
+        "hash": "d2124cea",
+        "encoded": "*%20@param%20%7Bstring%7D%20directory%20-%20Directory%20path",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "2cf561",
+        "hash": "43449f3f",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "55": {
+        "chunkId": "2c48de",
+        "hash": "cbed16df",
+        "encoded": "async%20scanDirectory(directory)%20%7B",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "2c48de",
+        "hash": "97b28ea6",
+        "encoded": "const%20items%20=%20fs.readdirSync(directory);",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "2c48de",
+        "hash": "d01bde41",
+        "encoded": "for%20(const%20item%20of%20items)%20%7B",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "2c48de",
+        "hash": "11dae04b",
+        "encoded": "const%20fullPath%20=%20path.join(directory,%20item);",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "2c48de",
+        "hash": "c2b3f424",
+        "encoded": "const%20stat%20=%20fs.statSync(fullPath);",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "2c48de",
+        "hash": "a99baff7",
+        "encoded": "if%20(stat.isDirectory()%20&&%20!this.shouldSkipDirectory(item))%20%7B",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "2c48de",
+        "hash": "52d212e5",
+        "encoded": "await%20this.scanDirectory(fullPath);",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "2c48de",
+        "hash": "67d1fedf",
+        "encoded": "%7D%20else%20if%20(stat.isFile()%20&&%20this.isJavaScriptFile(item))%20%7B",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "2c48de",
+        "hash": "831c55cf",
+        "encoded": "await%20this.checkFile(fullPath);",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "2cf561",
+        "hash": "f706ff69",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "67": {
+        "chunkId": "2cf561",
+        "hash": "bf862585",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "68": {
+        "chunkId": "2cf561",
+        "hash": "e4d82fa4",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "70": {
+        "chunkId": "2cf561",
+        "hash": "b5d2d83c",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "71": {
+        "chunkId": "2c48de",
+        "hash": "53bfa047",
+        "encoded": "*%20Check%20if%20directory%20should%20be%20skipped",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "2c48de",
+        "hash": "1a2bc1f2",
+        "encoded": "*%20@param%20%7Bstring%7D%20dirname%20-%20Directory%20name",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "2c48de",
+        "hash": "3eef61e6",
+        "encoded": "*%20@returns%20%7Bboolean%7D%20-%20Should%20skip",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "2cf561",
+        "hash": "e3774e70",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "75": {
+        "chunkId": "2c48de",
+        "hash": "6d6c43d4",
+        "encoded": "shouldSkipDirectory(dirname)%20%7B",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "2c48de",
+        "hash": "e952c8e0",
+        "encoded": "const%20skipDirs%20=%20%5B'node_modules',%20'.git',%20'coverage',%20'dist',%20'build'%5D;",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "2c48de",
+        "hash": "a8e31e95",
+        "encoded": "return%20skipDirs.includes(dirname);",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "2cf561",
+        "hash": "c46ffadb",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "80": {
+        "chunkId": "2cf561",
+        "hash": "d85e6698",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "81": {
+        "chunkId": "2c48de",
+        "hash": "ea8bd9d2",
+        "encoded": "*%20Check%20if%20file%20is%20a%20JavaScript%20file",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "2c48de",
+        "hash": "d425d3e9",
+        "encoded": "*%20@param%20%7Bstring%7D%20filename%20-%20File%20name",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "2c48de",
+        "hash": "29f92077",
+        "encoded": "*%20@returns%20%7Bboolean%7D%20-%20Is%20JavaScript%20file",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "2cf561",
+        "hash": "268bf65a",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "85": {
+        "chunkId": "2c48de",
+        "hash": "96f8e87f",
+        "encoded": "isJavaScriptFile(filename)%20%7B",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "2c48de",
+        "hash": "e29d234d",
+        "encoded": "return%20filename.endsWith('.js')%20%7C%7C%20filename.endsWith('.mjs');",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "2cf561",
+        "hash": "f4ff50cd",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "89": {
+        "chunkId": "2cf561",
+        "hash": "10209776",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "90": {
+        "chunkId": "2c48de",
+        "hash": "5ab808be",
+        "encoded": "*%20Check%20individual%20file%20for%20syntax%20errors",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "2c48de",
+        "hash": "01d33104",
+        "encoded": "*%20@param%20%7Bstring%7D%20filePath%20-%20File%20path",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "2cf561",
+        "hash": "14261a2c",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "93": {
+        "chunkId": "2c48de",
+        "hash": "137cff77",
+        "encoded": "async%20checkFile(filePath)%20%7B",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "2cf561",
+        "hash": "c1b873e0",
+        "encoded": "try%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "95": {
+        "chunkId": "2c48de",
+        "hash": "79c5bd69",
+        "encoded": "const%20content%20=%20fs.readFileSync(filePath,%20'utf8');",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "2c48de",
+        "hash": "9f333efd",
+        "encoded": "this.checkedFiles.push(filePath);",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "2c48de",
+        "hash": "a8effd5e",
+        "encoded": "this.checkBasicSyntax(filePath,%20content);",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "2cf561",
+        "hash": "d5ef56b1",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "2c48de",
+        "hash": "53ac4f8e",
+        "encoded": "new%20Function(content);",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "2c48de",
+        "hash": "8a7985c5",
+        "encoded": "%7D%20catch%20(syntaxError)%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "104": {
+        "chunkId": "2c48de",
+        "hash": "5a891924",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "2c48de",
+        "hash": "8d7ddfae",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "2c48de",
+        "hash": "2c3a38ab",
+        "encoded": "message:%20syntaxError.message,",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "2c48de",
+        "hash": "a3a5defb",
+        "encoded": "line:%20this.extractLineNumber(syntaxError.message),",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "2c48de",
+        "hash": "ec88440d",
+        "encoded": "type:%20'syntax'",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "2cf561",
+        "hash": "0bf9a8ad",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "2cf561",
+        "hash": "a4ba47af",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "2cf561",
+        "hash": "11fee487",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "113": {
+        "chunkId": "2c48de",
+        "hash": "757bac23",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "2c48de",
+        "hash": "19746a85",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "115": {
+        "chunkId": "2c48de",
+        "hash": "ae8a9f07",
+        "encoded": "message:%20%60Cannot%20read%20file:%20$%7Berror.message%7D%60,",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "2c48de",
+        "hash": "c19b0d6b",
+        "encoded": "type:%20'file'",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "2cf561",
+        "hash": "23f7427f",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "2cf561",
+        "hash": "715028b0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "2cf561",
+        "hash": "beea77ea",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "121": {
+        "chunkId": "2cf561",
+        "hash": "5221631e",
+        "encoded": "/**",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "122": {
+        "chunkId": "2c48de",
+        "hash": "8c5ccfd1",
+        "encoded": "*%20Check%20for%20basic%20syntax%20issues",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "2c48de",
+        "hash": "d65b2b52",
+        "encoded": "*%20@param%20%7Bstring%7D%20filePath%20-%20File%20path",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "124": {
+        "chunkId": "2c48de",
+        "hash": "dbe26108",
+        "encoded": "*%20@param%20%7Bstring%7D%20content%20-%20File%20content",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "2cf561",
+        "hash": "b5ab79f2",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "2c48de",
+        "hash": "07b4c243",
+        "encoded": "checkBasicSyntax(filePath,%20content)%20%7B",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "2c48de",
+        "hash": "b1fdfded",
+        "encoded": "const%20lines%20=%20content.split('%5Cn');",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "130": {
+        "chunkId": "2c48de",
+        "hash": "6c92e196",
+        "encoded": "let%20braceCount%20=%200;",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "2c48de",
+        "hash": "6a2ad51a",
+        "encoded": "let%20parenCount%20=%200;",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "2c48de",
+        "hash": "446add7b",
+        "encoded": "let%20bracketCount%20=%200;",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "2c48de",
+        "hash": "75d5ec55",
+        "encoded": "for%20(let%20i%20=%200;%20i%20%3C%20lines.length;%20i++)%20%7B",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "2c48de",
+        "hash": "a2a5b57f",
+        "encoded": "const%20line%20=%20lines%5Bi%5D;",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "2c48de",
+        "hash": "c4473466",
+        "encoded": "for%20(const%20char%20of%20line)%20%7B",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "2c48de",
+        "hash": "e4266434",
+        "encoded": "switch%20(char)%20%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "2c48de",
+        "hash": "71166511",
+        "encoded": "case%20'%7B':",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "2c48de",
+        "hash": "2434de39",
+        "encoded": "braceCount++;",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "2cf561",
+        "hash": "26bae16d",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "2c48de",
+        "hash": "1eda561c",
+        "encoded": "case%20'%7D':",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "2c48de",
+        "hash": "0b00753d",
+        "encoded": "braceCount--;",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "2cf561",
+        "hash": "3c6d1ec1",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "2c48de",
+        "hash": "cf9fbcb0",
+        "encoded": "case%20'(':",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "2c48de",
+        "hash": "065551a6",
+        "encoded": "parenCount++;",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "2cf561",
+        "hash": "6508a179",
+        "encoded": "break;",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "149": {
+        "chunkId": "2c48de",
+        "hash": "14d731fc",
+        "encoded": "case%20')':",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "2c48de",
+        "hash": "93f65e47",
+        "encoded": "parenCount--;",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "2c48de",
+        "hash": "06d11e08",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "2c48de",
+        "hash": "05751991",
+        "encoded": "case%20'%5B':",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "2c48de",
+        "hash": "8244ef57",
+        "encoded": "bracketCount++;",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "154": {
+        "chunkId": "2c48de",
+        "hash": "3123a186",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "2c48de",
+        "hash": "7197e3b4",
+        "encoded": "case%20'%5D':",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "2c48de",
+        "hash": "cd73ba78",
+        "encoded": "bracketCount--;",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "2c48de",
+        "hash": "92acfdce",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "2cf561",
+        "hash": "b7a756fe",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "159": {
+        "chunkId": "2cf561",
+        "hash": "53cff946",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "2cf561",
+        "hash": "e9785117",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "2c48de",
+        "hash": "1a3061a3",
+        "encoded": "if%20(braceCount%20!==%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "2c48de",
+        "hash": "f116eb87",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "2c48de",
+        "hash": "92fca46f",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "2c48de",
+        "hash": "072e9b29",
+        "encoded": "message:%20%60Unmatched%20braces:%20$%7BbraceCount%20%3E%200%20?%20'missing%20closing'%20:%20'extra%20closing'%7D%20brace(s)%60,",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "2c48de",
+        "hash": "de045689",
+        "encoded": "type:%20'structure'",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "2cf561",
+        "hash": "4c5b7b1d",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "2cf561",
+        "hash": "4a829956",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "2c48de",
+        "hash": "2d43c074",
+        "encoded": "if%20(parenCount%20!==%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "2c48de",
+        "hash": "3d52efe9",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "2c48de",
+        "hash": "df7afe2a",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "2c48de",
+        "hash": "454c6caa",
+        "encoded": "message:%20%60Unmatched%20parentheses:%20$%7BparenCount%20%3E%200%20?%20'missing%20closing'%20:%20'extra%20closing'%7D%20parenthesis%60,",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "175": {
+        "chunkId": "2c48de",
+        "hash": "cc1d7a34",
+        "encoded": "type:%20'structure'",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "2cf561",
+        "hash": "9a650e63",
+        "encoded": "%7D);",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "177": {
+        "chunkId": "2cf561",
+        "hash": "5efbcd97",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "2c48de",
+        "hash": "a163a8b1",
+        "encoded": "if%20(bracketCount%20!==%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "2c48de",
+        "hash": "715767fd",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "2c48de",
+        "hash": "6c318d64",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "2c48de",
+        "hash": "72b705e3",
+        "encoded": "message:%20%60Unmatched%20brackets:%20$%7BbracketCount%20%3E%200%20?%20'missing%20closing'%20:%20'extra%20closing'%7D%20bracket(s)%60,",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "2c48de",
+        "hash": "7df1080a",
+        "encoded": "type:%20'structure'",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "2cf561",
+        "hash": "dee1f66f",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "2cf561",
+        "hash": "536b52c1",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "186": {
+        "chunkId": "2cf561",
+        "hash": "92ab12a1",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "188": {
+        "chunkId": "2cf561",
+        "hash": "17f9681e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "2c48de",
+        "hash": "9f78dfb6",
+        "encoded": "*%20Extract%20line%20number%20from%20error%20message",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "2c48de",
+        "hash": "61e59e08",
+        "encoded": "*%20@param%20%7Bstring%7D%20message%20-%20Error%20message",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "2c48de",
+        "hash": "087162c9",
+        "encoded": "*%20@returns%20%7Bnumber%7Cnull%7D%20-%20Line%20number",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "2cf561",
+        "hash": "d6f49200",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "2c48de",
+        "hash": "f5aa5c71",
+        "encoded": "extractLineNumber(message)%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "194": {
+        "chunkId": "2c48de",
+        "hash": "fe666beb",
+        "encoded": "const%20match%20=%20message.match(/line%20(%5Cd+)/i);",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "195": {
+        "chunkId": "2c48de",
+        "hash": "0be6d2e6",
+        "encoded": "return%20match%20?%20parseInt(match%5B1%5D)%20:%20null;",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "2cf561",
+        "hash": "990329ab",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "2cf561",
+        "hash": "6cca99d2",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "2c48de",
+        "hash": "2028e98d",
+        "encoded": "*%20Fix%20common%20syntax%20issues%20automatically",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "2c48de",
+        "hash": "73da2e60",
+        "encoded": "*%20@param%20%7Bstring%7D%20filePath%20-%20File%20path",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "2c48de",
+        "hash": "640efa7c",
+        "encoded": "*%20@returns%20%7Bboolean%7D%20-%20Whether%20file%20was%20fixed",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "202": {
+        "chunkId": "2cf561",
+        "hash": "0e3cb2ab",
+        "encoded": "*/",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "203": {
+        "chunkId": "2c48de",
+        "hash": "a980609d",
+        "encoded": "async%20autoFix(filePath)%20%7B",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "2c48de",
+        "hash": "066dce44",
+        "encoded": "try%20%7B",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "205": {
+        "chunkId": "2c48de",
+        "hash": "e973b089",
+        "encoded": "let%20content%20=%20fs.readFileSync(filePath,%20'utf8');",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "2c48de",
+        "hash": "d9712f3e",
+        "encoded": "let%20modified%20=%20false;",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "2c48de",
+        "hash": "9fdf6586",
+        "encoded": "const%20trailingCommaRegex%20=%20/,(%5Cs*%5B%7D%5C%5D%5D)/g;",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "2c48de",
+        "hash": "28f7efe5",
+        "encoded": "if%20(trailingCommaRegex.test(content))%20%7B",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "2c48de",
+        "hash": "c310b648",
+        "encoded": "content%20=%20content.replace(trailingCommaRegex,%20'$1');",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "2c48de",
+        "hash": "5116d0df",
+        "encoded": "modified%20=%20true;",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "212": {
+        "chunkId": "2cf561",
+        "hash": "8e01390a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "2c48de",
+        "hash": "f0a52a09",
+        "encoded": "if%20(modified)%20%7B",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "2c48de",
+        "hash": "2c861797",
+        "encoded": "const%20backup%20=%20%60$%7BfilePath%7D.backup%60;",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "218": {
+        "chunkId": "2c48de",
+        "hash": "554a9f60",
+        "encoded": "fs.writeFileSync(backup,%20fs.readFileSync(filePath));",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "2c48de",
+        "hash": "9859e610",
+        "encoded": "fs.writeFileSync(filePath,%20content);",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "2c48de",
+        "hash": "789098cb",
+        "encoded": "console.log(%60%E2%9C%85%20Auto-fixed%20$%7BfilePath%7D%20(backup%20saved%20as%20$%7Bbackup%7D)%60);",
+        "prevChunkIds": [
+          "2cf561"
+        ]
+      },
+      "222": {
+        "chunkId": "2c48de",
+        "hash": "76616a83",
+        "encoded": "return%20true;",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "2c48de",
+        "hash": "75bbcadd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "2c48de",
+        "hash": "f575bfbd",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "2c48de",
+        "hash": "8df5aa8b",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "2c48de",
+        "hash": "ed20f4e0",
+        "encoded": "console.error(%60%E2%9D%8C%20Failed%20to%20auto-fix%20$%7BfilePath%7D:%60,%20error.message);",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "2c48de",
+        "hash": "6e9aaaec",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "2c48de",
+        "hash": "85a5304b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "2c48de",
+        "hash": "6f19d2d6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "2c48de",
+        "hash": "9d1eb832",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "2c48de",
+        "hash": "2ff185c9",
+        "encoded": "//%20CLI%20interface",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "2c48de",
+        "hash": "951b489e",
+        "encoded": "if%20(require.main%20===%20module)%20%7B",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "2c48de",
+        "hash": "4f9cc44b",
+        "encoded": "const%20args%20=%20process.argv.slice(2);",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "2c48de",
+        "hash": "d0dcd41a",
+        "encoded": "const%20command%20=%20args%5B0%5D%20%7C%7C%20'scan';",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "74adfb",
+        "hash": "2474f984",
+        "encoded": "const%20fs%20=%20require('fs');",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "74adfb",
+        "hash": "e68d231b",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "74adfb",
+        "hash": "d4e9edb1",
+        "encoded": "class%20SyntaxChecker%20%7B",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "74adfb",
+        "hash": "7915631b",
+        "encoded": "constructor()%20%7B",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "74adfb",
+        "hash": "6f528cdb",
+        "encoded": "this.errors%20=%20%5B%5D;",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "74adfb",
+        "hash": "e53470c1",
+        "encoded": "this.checkedFiles%20=%20%5B%5D;",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "74adfb",
+        "hash": "1f1b2746",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "74adfb",
+        "hash": "f65ee3fa",
+        "encoded": "async%20scanProject(directory%20=%20'.')%20%7B",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "74adfb",
+        "hash": "2cfb7ff3",
+        "encoded": "console.log('%F0%9F%94%8D%20Scanning%20project%20for%20syntax%20errors...%5Cn');",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "74adfb",
+        "hash": "3922c0a7",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "74adfb",
+        "hash": "0bf93034",
+        "encoded": "await%20this.scanDirectory(directory);",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "74adfb",
+        "hash": "b74c6574",
+        "encoded": "if%20(this.errors.length%20===%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "74adfb",
+        "hash": "853c8fcf",
+        "encoded": "console.log('%E2%9C%85%20No%20syntax%20errors%20found');",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "74adfb",
+        "hash": "a2c2d509",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "74adfb",
+        "hash": "415767d3",
+        "encoded": "success:%20true,",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "74adfb",
+        "hash": "0a63d817",
+        "encoded": "filesChecked:%20this.checkedFiles.length,",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "74adfb",
+        "hash": "09b2a561",
+        "encoded": "errors:%20%5B%5D",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "74adfb",
+        "hash": "4b015219",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "74adfb",
+        "hash": "90077ed1",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "74adfb",
+        "hash": "133a1ced",
+        "encoded": "console.log(%60%E2%9D%8C%20Found%20$%7Bthis.errors.length%7D%20syntax%20error(s):%60);",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "74adfb",
+        "hash": "d804de30",
+        "encoded": "this.errors.forEach((error,%20index)%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "74adfb",
+        "hash": "4cff6602",
+        "encoded": "console.log(%60%5Cn$%7Bindex%20+%201%7D.%20$%7Berror.file%7D:%60);",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "74adfb",
+        "hash": "1f12f46d",
+        "encoded": "console.log(%60%20%20%20Error:%20$%7Berror.message%7D%60);",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "74adfb",
+        "hash": "1bdf1e7f",
+        "encoded": "console.log(%60%20%20%20Line:%20$%7Berror.line%20%7C%7C%20'Unknown'%7D%60);",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "74adfb",
+        "hash": "0876909a",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "74adfb",
+        "hash": "5a87bea4",
+        "encoded": "return%20%7B",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "74adfb",
+        "hash": "6829bfa0",
+        "encoded": "success:%20false,",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "74adfb",
+        "hash": "f9a50ff8",
+        "encoded": "filesChecked:%20this.checkedFiles.length,",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "74adfb",
+        "hash": "4f6fc15e",
+        "encoded": "errors:%20this.errors",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "74adfb",
+        "hash": "ed9c6da9",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "74adfb",
+        "hash": "e457dc27",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "74adfb",
+        "hash": "31a90b4c",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "74adfb",
+        "hash": "3ebbb234",
+        "encoded": "console.error('%E2%9D%8C%20Scan%20failed:',%20error.message);",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "74adfb",
+        "hash": "5df3b7b8",
+        "encoded": "throw%20error;",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "74adfb",
+        "hash": "a225615e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "74adfb",
+        "hash": "c663f07c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "74adfb",
+        "hash": "07a2191f",
+        "encoded": "async%20scanDirectory(directory)%20%7B",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "74adfb",
+        "hash": "94963ffe",
+        "encoded": "const%20items%20=%20fs.readdirSync(directory);",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "74adfb",
+        "hash": "af8f2689",
+        "encoded": "for%20(const%20item%20of%20items)%20%7B",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "74adfb",
+        "hash": "08279445",
+        "encoded": "const%20fullPath%20=%20path.join(directory,%20item);",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "74adfb",
+        "hash": "85e56676",
+        "encoded": "const%20stat%20=%20fs.statSync(fullPath);",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "74adfb",
+        "hash": "9a6b56bc",
+        "encoded": "if%20(stat.isDirectory()%20&&%20!this.shouldSkipDirectory(item))%20%7B",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "74adfb",
+        "hash": "ccad6a54",
+        "encoded": "await%20this.scanDirectory(fullPath);",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "74adfb",
+        "hash": "d7d81929",
+        "encoded": "%7D%20else%20if%20(stat.isFile()%20&&%20this.isJavaScriptFile(item))%20%7B",
+        "prevChunkIds": []
+      },
+      "289": {
+        "chunkId": "74adfb",
+        "hash": "6b3beb59",
+        "encoded": "await%20this.checkFile(fullPath);",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "74adfb",
+        "hash": "fbb398b5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "74adfb",
+        "hash": "3ecc5ee5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "74adfb",
+        "hash": "8a2145e7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "74adfb",
+        "hash": "2a3842f0",
+        "encoded": "shouldSkipDirectory(dirname)%20%7B",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "74adfb",
+        "hash": "840df01c",
+        "encoded": "const%20skipDirs%20=%20%5B'node_modules',%20'.git',%20'coverage',%20'dist',%20'build'%5D;",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "74adfb",
+        "hash": "3b1e6379",
+        "encoded": "return%20skipDirs.includes(dirname);",
+        "prevChunkIds": []
+      },
+      "297": {
+        "chunkId": "74adfb",
+        "hash": "24d7719a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "74adfb",
+        "hash": "3caf4e7d",
+        "encoded": "isJavaScriptFile(filename)%20%7B",
+        "prevChunkIds": []
+      },
+      "300": {
+        "chunkId": "74adfb",
+        "hash": "f26f150d",
+        "encoded": "return%20filename.endsWith('.js')%20%7C%7C%20filename.endsWith('.mjs');",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "74adfb",
+        "hash": "6a99a355",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "74adfb",
+        "hash": "bbd87444",
+        "encoded": "async%20checkFile(filePath)%20%7B",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "74adfb",
+        "hash": "64f9f57b",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "305": {
+        "chunkId": "74adfb",
+        "hash": "c17b55b8",
+        "encoded": "const%20content%20=%20fs.readFileSync(filePath,%20'utf8');",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "74adfb",
+        "hash": "2f87b44f",
+        "encoded": "this.checkedFiles.push(filePath);",
+        "prevChunkIds": []
+      },
+      "308": {
+        "chunkId": "74adfb",
+        "hash": "3401935b",
+        "encoded": "this.checkBasicSyntax(filePath,%20content);",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "74adfb",
+        "hash": "e1ae8718",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "74adfb",
+        "hash": "45b5c0c1",
+        "encoded": "new%20Function(content);",
+        "prevChunkIds": []
+      },
+      "312": {
+        "chunkId": "74adfb",
+        "hash": "7bbf0d6f",
+        "encoded": "%7D%20catch%20(syntaxError)%20%7B",
+        "prevChunkIds": []
+      },
+      "313": {
+        "chunkId": "74adfb",
+        "hash": "c9838544",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "74adfb",
+        "hash": "64c51d53",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "74adfb",
+        "hash": "cb390fa4",
+        "encoded": "message:%20syntaxError.message,",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "74adfb",
+        "hash": "38855a06",
+        "encoded": "line:%20this.extractLineNumber(syntaxError.message),",
+        "prevChunkIds": []
+      },
+      "317": {
+        "chunkId": "74adfb",
+        "hash": "5a43a8e0",
+        "encoded": "type:%20'syntax'",
+        "prevChunkIds": []
+      },
+      "318": {
+        "chunkId": "74adfb",
+        "hash": "724ed14b",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "74adfb",
+        "hash": "9fadf0fc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "321": {
+        "chunkId": "74adfb",
+        "hash": "5c8dce3d",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "322": {
+        "chunkId": "74adfb",
+        "hash": "04817d4d",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "323": {
+        "chunkId": "74adfb",
+        "hash": "b7830991",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "324": {
+        "chunkId": "74adfb",
+        "hash": "cc380443",
+        "encoded": "message:%20%60Cannot%20read%20file:%20$%7Berror.message%7D%60,",
+        "prevChunkIds": []
+      },
+      "325": {
+        "chunkId": "74adfb",
+        "hash": "c315e351",
+        "encoded": "type:%20'file'",
+        "prevChunkIds": []
+      },
+      "326": {
+        "chunkId": "74adfb",
+        "hash": "86180112",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "327": {
+        "chunkId": "74adfb",
+        "hash": "c35ae2aa",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "328": {
+        "chunkId": "74adfb",
+        "hash": "869f71d8",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "330": {
+        "chunkId": "74adfb",
+        "hash": "2cedaff0",
+        "encoded": "checkBasicSyntax(filePath,%20content)%20%7B",
+        "prevChunkIds": []
+      },
+      "331": {
+        "chunkId": "74adfb",
+        "hash": "dde7c07f",
+        "encoded": "const%20lines%20=%20content.split('%5Cn');",
+        "prevChunkIds": []
+      },
+      "333": {
+        "chunkId": "74adfb",
+        "hash": "b44f0f18",
+        "encoded": "let%20braceCount%20=%200;",
+        "prevChunkIds": []
+      },
+      "334": {
+        "chunkId": "74adfb",
+        "hash": "cb8528e1",
+        "encoded": "let%20parenCount%20=%200;",
+        "prevChunkIds": []
+      },
+      "335": {
+        "chunkId": "74adfb",
+        "hash": "7a135d74",
+        "encoded": "let%20bracketCount%20=%200;",
+        "prevChunkIds": []
+      },
+      "337": {
+        "chunkId": "74adfb",
+        "hash": "3fa9b8f9",
+        "encoded": "for%20(let%20i%20=%200;%20i%20%3C%20lines.length;%20i++)%20%7B",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "74adfb",
+        "hash": "deca81ca",
+        "encoded": "const%20line%20=%20lines%5Bi%5D;",
+        "prevChunkIds": []
+      },
+      "340": {
+        "chunkId": "74adfb",
+        "hash": "3dce479f",
+        "encoded": "for%20(const%20char%20of%20line)%20%7B",
+        "prevChunkIds": []
+      },
+      "341": {
+        "chunkId": "74adfb",
+        "hash": "09661ca7",
+        "encoded": "switch%20(char)%20%7B",
+        "prevChunkIds": []
+      },
+      "342": {
+        "chunkId": "74adfb",
+        "hash": "6491a5ee",
+        "encoded": "case%20'%7B':",
+        "prevChunkIds": []
+      },
+      "343": {
+        "chunkId": "74adfb",
+        "hash": "0c93bba4",
+        "encoded": "braceCount++;",
+        "prevChunkIds": []
+      },
+      "344": {
+        "chunkId": "74adfb",
+        "hash": "b07f8839",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "345": {
+        "chunkId": "74adfb",
+        "hash": "737400d4",
+        "encoded": "case%20'%7D':",
+        "prevChunkIds": []
+      },
+      "346": {
+        "chunkId": "74adfb",
+        "hash": "e800280d",
+        "encoded": "braceCount--;",
+        "prevChunkIds": []
+      },
+      "347": {
+        "chunkId": "74adfb",
+        "hash": "c8885034",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "348": {
+        "chunkId": "74adfb",
+        "hash": "f0b0d1d5",
+        "encoded": "case%20'(':",
+        "prevChunkIds": []
+      },
+      "349": {
+        "chunkId": "74adfb",
+        "hash": "e44b459d",
+        "encoded": "parenCount++;",
+        "prevChunkIds": []
+      },
+      "350": {
+        "chunkId": "74adfb",
+        "hash": "8dda4503",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "351": {
+        "chunkId": "74adfb",
+        "hash": "18ac74ea",
+        "encoded": "case%20')':",
+        "prevChunkIds": []
+      },
+      "352": {
+        "chunkId": "74adfb",
+        "hash": "dd7f6f9f",
+        "encoded": "parenCount--;",
+        "prevChunkIds": []
+      },
+      "353": {
+        "chunkId": "74adfb",
+        "hash": "f259c127",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "354": {
+        "chunkId": "74adfb",
+        "hash": "e48caf31",
+        "encoded": "case%20'%5B':",
+        "prevChunkIds": []
+      },
+      "355": {
+        "chunkId": "74adfb",
+        "hash": "3c9d9232",
+        "encoded": "bracketCount++;",
+        "prevChunkIds": []
+      },
+      "356": {
+        "chunkId": "74adfb",
+        "hash": "9fd871a9",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "357": {
+        "chunkId": "74adfb",
+        "hash": "24bcbcfd",
+        "encoded": "case%20'%5D':",
+        "prevChunkIds": []
+      },
+      "358": {
+        "chunkId": "74adfb",
+        "hash": "23308f78",
+        "encoded": "bracketCount--;",
+        "prevChunkIds": []
+      },
+      "359": {
+        "chunkId": "74adfb",
+        "hash": "619d07d2",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "360": {
+        "chunkId": "74adfb",
+        "hash": "65468654",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "361": {
+        "chunkId": "74adfb",
+        "hash": "967cd31b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "362": {
+        "chunkId": "74adfb",
+        "hash": "6841e645",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "364": {
+        "chunkId": "74adfb",
+        "hash": "5757c624",
+        "encoded": "if%20(braceCount%20!==%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "365": {
+        "chunkId": "74adfb",
+        "hash": "95f80fb6",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "366": {
+        "chunkId": "74adfb",
+        "hash": "500c27e3",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "367": {
+        "chunkId": "74adfb",
+        "hash": "10fc5756",
+        "encoded": "message:%20%60Unmatched%20braces:%20$%7BbraceCount%20%3E%200%20?%20'missing%20closing'%20:%20'extra%20closing'%7D%20brace(s)%60,",
+        "prevChunkIds": []
+      },
+      "368": {
+        "chunkId": "74adfb",
+        "hash": "118a48f5",
+        "encoded": "type:%20'structure'",
+        "prevChunkIds": []
+      },
+      "369": {
+        "chunkId": "74adfb",
+        "hash": "38624ae8",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "370": {
+        "chunkId": "74adfb",
+        "hash": "4d8336e7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "372": {
+        "chunkId": "74adfb",
+        "hash": "275aa7a0",
+        "encoded": "if%20(parenCount%20!==%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "373": {
+        "chunkId": "74adfb",
+        "hash": "893ab18f",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "374": {
+        "chunkId": "74adfb",
+        "hash": "c82d47ba",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "375": {
+        "chunkId": "74adfb",
+        "hash": "38d6cc17",
+        "encoded": "message:%20%60Unmatched%20parentheses:%20$%7BparenCount%20%3E%200%20?%20'missing%20closing'%20:%20'extra%20closing'%7D%20parenthesis%60,",
+        "prevChunkIds": []
+      },
+      "376": {
+        "chunkId": "74adfb",
+        "hash": "9a5cd9b0",
+        "encoded": "type:%20'structure'",
+        "prevChunkIds": []
+      },
+      "377": {
+        "chunkId": "74adfb",
+        "hash": "1291acb0",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "378": {
+        "chunkId": "74adfb",
+        "hash": "749a6433",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "380": {
+        "chunkId": "74adfb",
+        "hash": "1769c77b",
+        "encoded": "if%20(bracketCount%20!==%200)%20%7B",
+        "prevChunkIds": []
+      },
+      "381": {
+        "chunkId": "74adfb",
+        "hash": "e7abccec",
+        "encoded": "this.errors.push(%7B",
+        "prevChunkIds": []
+      },
+      "382": {
+        "chunkId": "74adfb",
+        "hash": "03e80dd8",
+        "encoded": "file:%20filePath,",
+        "prevChunkIds": []
+      },
+      "383": {
+        "chunkId": "74adfb",
+        "hash": "06b05fb0",
+        "encoded": "message:%20%60Unmatched%20brackets:%20$%7BbracketCount%20%3E%200%20?%20'missing%20closing'%20:%20'extra%20closing'%7D%20bracket(s)%60,",
+        "prevChunkIds": []
+      },
+      "384": {
+        "chunkId": "74adfb",
+        "hash": "d32bc77b",
+        "encoded": "type:%20'structure'",
+        "prevChunkIds": []
+      },
+      "385": {
+        "chunkId": "74adfb",
+        "hash": "e50f2518",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "386": {
+        "chunkId": "74adfb",
+        "hash": "e90535c0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "387": {
+        "chunkId": "74adfb",
+        "hash": "9e53eae0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "389": {
+        "chunkId": "74adfb",
+        "hash": "d6648563",
+        "encoded": "extractLineNumber(message)%20%7B",
+        "prevChunkIds": []
+      },
+      "390": {
+        "chunkId": "74adfb",
+        "hash": "d68d95cb",
+        "encoded": "const%20match%20=%20message.match(/line%20(%5Cd+)/i);",
+        "prevChunkIds": []
+      },
+      "391": {
+        "chunkId": "74adfb",
+        "hash": "c49e1532",
+        "encoded": "return%20match%20?%20parseInt(match%5B1%5D)%20:%20null;",
+        "prevChunkIds": []
+      },
+      "392": {
+        "chunkId": "74adfb",
+        "hash": "04240e1e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "394": {
+        "chunkId": "74adfb",
+        "hash": "64727430",
+        "encoded": "async%20autoFix(filePath)%20%7B",
+        "prevChunkIds": []
+      },
+      "395": {
+        "chunkId": "74adfb",
+        "hash": "a6054596",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "396": {
+        "chunkId": "74adfb",
+        "hash": "8ce632c9",
+        "encoded": "let%20content%20=%20fs.readFileSync(filePath,%20'utf8');",
+        "prevChunkIds": []
+      },
+      "397": {
+        "chunkId": "74adfb",
+        "hash": "98af6b15",
+        "encoded": "let%20modified%20=%20false;",
+        "prevChunkIds": []
+      },
+      "399": {
+        "chunkId": "74adfb",
+        "hash": "4b5a6d67",
+        "encoded": "const%20trailingCommaRegex%20=%20/,(%5Cs*%5B%7D%5C%5D%5D)/g;",
+        "prevChunkIds": []
+      },
+      "400": {
+        "chunkId": "74adfb",
+        "hash": "a0800c6a",
+        "encoded": "if%20(trailingCommaRegex.test(content))%20%7B",
+        "prevChunkIds": []
+      },
+      "401": {
+        "chunkId": "74adfb",
+        "hash": "930b21b5",
+        "encoded": "content%20=%20content.replace(trailingCommaRegex,%20'$1');",
+        "prevChunkIds": []
+      },
+      "402": {
+        "chunkId": "74adfb",
+        "hash": "79e1269b",
+        "encoded": "modified%20=%20true;",
+        "prevChunkIds": []
+      },
+      "403": {
+        "chunkId": "74adfb",
+        "hash": "a3f445bb",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "405": {
+        "chunkId": "74adfb",
+        "hash": "2cdcfb52",
+        "encoded": "if%20(modified)%20%7B",
+        "prevChunkIds": []
+      },
+      "406": {
+        "chunkId": "74adfb",
+        "hash": "72eca91b",
+        "encoded": "const%20backup%20=%20%60$%7BfilePath%7D.backup%60;",
+        "prevChunkIds": []
+      },
+      "407": {
+        "chunkId": "74adfb",
+        "hash": "20f3eb9f",
+        "encoded": "fs.writeFileSync(backup,%20fs.readFileSync(filePath));",
+        "prevChunkIds": []
+      },
+      "408": {
+        "chunkId": "74adfb",
+        "hash": "6ce8a312",
+        "encoded": "fs.writeFileSync(filePath,%20content);",
+        "prevChunkIds": []
+      },
+      "409": {
+        "chunkId": "74adfb",
+        "hash": "7f9bba56",
+        "encoded": "console.log(%60%E2%9C%85%20Auto-fixed%20$%7BfilePath%7D%20(backup%20saved%20as%20$%7Bbackup%7D)%60);",
+        "prevChunkIds": []
+      },
+      "410": {
+        "chunkId": "74adfb",
+        "hash": "335d1bbf",
+        "encoded": "return%20true;",
+        "prevChunkIds": []
+      },
+      "411": {
+        "chunkId": "74adfb",
+        "hash": "c239ce6e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "413": {
+        "chunkId": "74adfb",
+        "hash": "82baf7b9",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "414": {
+        "chunkId": "74adfb",
+        "hash": "8ce5e4d2",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "415": {
+        "chunkId": "74adfb",
+        "hash": "77aa8f8a",
+        "encoded": "console.error(%60%E2%9D%8C%20Failed%20to%20auto-fix%20$%7BfilePath%7D:%60,%20error.message);",
+        "prevChunkIds": []
+      },
+      "416": {
+        "chunkId": "74adfb",
+        "hash": "487f6c65",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "417": {
+        "chunkId": "74adfb",
+        "hash": "46c44e63",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "418": {
+        "chunkId": "74adfb",
+        "hash": "23b808fb",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "419": {
+        "chunkId": "74adfb",
+        "hash": "31390138",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "421": {
+        "chunkId": "74adfb",
+        "hash": "14333d24",
+        "encoded": "if%20(require.main%20===%20module)%20%7B",
+        "prevChunkIds": []
+      },
+      "422": {
+        "chunkId": "74adfb",
+        "hash": "46cfd36f",
+        "encoded": "const%20args%20=%20process.argv.slice(2);",
+        "prevChunkIds": []
+      },
+      "423": {
+        "chunkId": "74adfb",
+        "hash": "f4d5a433",
+        "encoded": "const%20command%20=%20args%5B0%5D%20%7C%7C%20'scan';",
+        "prevChunkIds": []
+      },
+      "425": {
+        "chunkId": "74adfb",
+        "hash": "ab368eed",
+        "encoded": "const%20checker%20=%20new%20SyntaxChecker();",
+        "prevChunkIds": []
+      },
+      "427": {
+        "chunkId": "74adfb",
+        "hash": "c24544bf",
+        "encoded": "switch%20(command)%20%7B",
+        "prevChunkIds": []
+      },
+      "428": {
+        "chunkId": "74adfb",
+        "hash": "6235a35b",
+        "encoded": "case%20'scan':",
+        "prevChunkIds": []
+      },
+      "429": {
+        "chunkId": "74adfb",
+        "hash": "dcb6835d",
+        "encoded": "checker.scanProject(args%5B1%5D%20%7C%7C%20'.')",
+        "prevChunkIds": []
+      },
+      "430": {
+        "chunkId": "74adfb",
+        "hash": "16281508",
+        "encoded": ".then(result%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "431": {
+        "chunkId": "74adfb",
+        "hash": "bc1e7b38",
+        "encoded": "process.exit(result.success%20?%200%20:%201);",
+        "prevChunkIds": []
+      },
+      "432": {
+        "chunkId": "74adfb",
+        "hash": "4448861c",
+        "encoded": "%7D)",
+        "prevChunkIds": []
+      },
+      "433": {
+        "chunkId": "74adfb",
+        "hash": "11b29782",
+        "encoded": ".catch(error%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "434": {
+        "chunkId": "74adfb",
+        "hash": "68ace59c",
+        "encoded": "console.error('%E2%9D%8C%20Scan%20failed:',%20error.message);",
+        "prevChunkIds": []
+      },
+      "435": {
+        "chunkId": "74adfb",
+        "hash": "e5aed600",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "436": {
+        "chunkId": "74adfb",
+        "hash": "fe5a49a0",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "437": {
+        "chunkId": "74adfb",
+        "hash": "3651bc38",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "439": {
+        "chunkId": "74adfb",
+        "hash": "0eb34e5f",
+        "encoded": "case%20'fix':",
+        "prevChunkIds": []
+      },
+      "440": {
+        "chunkId": "74adfb",
+        "hash": "1a8d470e",
+        "encoded": "const%20filePath%20=%20args%5B1%5D;",
+        "prevChunkIds": []
+      },
+      "441": {
+        "chunkId": "74adfb",
+        "hash": "7ca8c71a",
+        "encoded": "if%20(!filePath)%20%7B",
+        "prevChunkIds": []
+      },
+      "442": {
+        "chunkId": "74adfb",
+        "hash": "3729f46d",
+        "encoded": "console.error('%E2%9D%8C%20Please%20specify%20a%20file%20to%20fix');",
+        "prevChunkIds": []
+      },
+      "443": {
+        "chunkId": "74adfb",
+        "hash": "94387f9c",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "444": {
+        "chunkId": "74adfb",
+        "hash": "b22d8b13",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "446": {
+        "chunkId": "74adfb",
+        "hash": "baa46463",
+        "encoded": "checker.autoFix(filePath)",
+        "prevChunkIds": []
+      },
+      "447": {
+        "chunkId": "74adfb",
+        "hash": "135303e8",
+        "encoded": ".then(fixed%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "448": {
+        "chunkId": "74adfb",
+        "hash": "c789283e",
+        "encoded": "console.log(fixed%20?%20'%E2%9C%85%20File%20fixed'%20:%20'%E2%84%B9%EF%B8%8F%20No%20fixes%20needed');",
+        "prevChunkIds": []
+      },
+      "449": {
+        "chunkId": "74adfb",
+        "hash": "36d7b233",
+        "encoded": "process.exit(0);",
+        "prevChunkIds": []
+      },
+      "450": {
+        "chunkId": "74adfb",
+        "hash": "cde47231",
+        "encoded": "%7D)",
+        "prevChunkIds": []
+      },
+      "451": {
+        "chunkId": "74adfb",
+        "hash": "fa558372",
+        "encoded": ".catch(error%20=%3E%20%7B",
+        "prevChunkIds": []
+      },
+      "452": {
+        "chunkId": "74adfb",
+        "hash": "03338fc4",
+        "encoded": "console.error('%E2%9D%8C%20Fix%20failed:',%20error.message);",
+        "prevChunkIds": []
+      },
+      "453": {
+        "chunkId": "74adfb",
+        "hash": "619ec949",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "454": {
+        "chunkId": "74adfb",
+        "hash": "d2eb43ce",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "455": {
+        "chunkId": "74adfb",
+        "hash": "548b3532",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "457": {
+        "chunkId": "74adfb",
+        "hash": "b26770db",
+        "encoded": "default:",
+        "prevChunkIds": []
+      },
+      "458": {
+        "chunkId": "74adfb",
+        "hash": "082778c6",
+        "encoded": "console.log('Usage:');",
+        "prevChunkIds": []
+      },
+      "459": {
+        "chunkId": "74adfb",
+        "hash": "e5307c98",
+        "encoded": "console.log('%20%20node%20syntax-checker.js%20scan%20%5Bdirectory%5D');",
+        "prevChunkIds": []
+      },
+      "460": {
+        "chunkId": "74adfb",
+        "hash": "fca5f8b5",
+        "encoded": "console.log('%20%20node%20syntax-checker.js%20fix%20%3Cfile%3E');",
+        "prevChunkIds": []
+      },
+      "461": {
+        "chunkId": "74adfb",
+        "hash": "fc5a0224",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "462": {
+        "chunkId": "74adfb",
+        "hash": "6b38b6ab",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "463": {
+        "chunkId": "74adfb",
+        "hash": "0f4ac0f9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "465": {
+        "chunkId": "bd6954",
+        "hash": "1070216d",
+        "encoded": "#%20Install%20dependencies",
+        "prevChunkIds": []
+      },
+      "466": {
+        "chunkId": "bd6954",
+        "hash": "5184a9a4",
+        "encoded": "npm%20install",
+        "prevChunkIds": []
+      },
+      "468": {
+        "chunkId": "bd6954",
+        "hash": "c8dc351f",
+        "encoded": "#%20Start%20the%20application",
+        "prevChunkIds": []
+      },
+      "469": {
+        "chunkId": "bd6954",
+        "hash": "8291e23e",
+        "encoded": "npm%20start",
+        "prevChunkIds": []
+      },
+      "471": {
+        "chunkId": "845651",
+        "hash": "5361d8c4",
+        "encoded": "%E2%9C%85%20No%20syntax%20errors%20found",
+        "prevChunkIds": []
+      },
+      "473": {
+        "chunkId": "845651",
+        "hash": "27cd8762",
+        "encoded": "%F0%9F%8E%AF%20Starting%20NumberSort%20Application...",
+        "prevChunkIds": []
+      },
+      "474": {
+        "chunkId": "845651",
+        "hash": "f6aeb893",
+        "encoded": "%F0%9F%9A%80%20Initializing%20Slingshot%20Framework...",
+        "prevChunkIds": []
+      },
+      "475": {
+        "chunkId": "845651",
+        "hash": "d3186943",
+        "encoded": "%F0%9F%93%81%20Created%20directory:%20./logs",
+        "prevChunkIds": []
+      },
+      "476": {
+        "chunkId": "845651",
+        "hash": "de332c79",
+        "encoded": "%F0%9F%93%81%20Created%20directory:%20./tmp",
+        "prevChunkIds": []
+      },
+      "477": {
+        "chunkId": "845651",
+        "hash": "48be464c",
+        "encoded": "%F0%9F%93%81%20Created%20directory:%20./uploads",
+        "prevChunkIds": []
+      },
+      "478": {
+        "chunkId": "845651",
+        "hash": "a5d1414a",
+        "encoded": "%F0%9F%93%9D%20Initializing%20logging%20system...",
+        "prevChunkIds": []
+      },
+      "479": {
+        "chunkId": "845651",
+        "hash": "64b4277c",
+        "encoded": "%E2%9C%85%20Logging%20system%20initialized",
+        "prevChunkIds": []
+      },
+      "480": {
+        "chunkId": "845651",
+        "hash": "80afb777",
+        "encoded": "%E2%9C%85%20Slingshot%20initialization%20complete",
+        "prevChunkIds": []
+      },
+      "481": {
+        "chunkId": "2c48de",
+        "hash": "c377dce5",
+        "encoded": "const%20checker%20=%20new%20SyntaxChecker();",
+        "prevChunkIds": []
+      },
+      "483": {
+        "chunkId": "2c48de",
+        "hash": "41de0625",
+        "encoded": "switch%20(command)%20%7B",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "484": {
+        "chunkId": "2c48de",
+        "hash": "7ccb8bea",
+        "encoded": "case%20'scan':",
+        "prevChunkIds": []
+      },
+      "485": {
+        "chunkId": "2c48de",
+        "hash": "6ed73c04",
+        "encoded": "checker.scanProject(args%5B1%5D%20%7C%7C%20'.')",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "486": {
+        "chunkId": "2c48de",
+        "hash": "804a3de9",
+        "encoded": ".then(result%20=%3E%20%7B",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "487": {
+        "chunkId": "2c48de",
+        "hash": "65cbdfcf",
+        "encoded": "process.exit(result.success%20?%200%20:%201);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "488": {
+        "chunkId": "2c48de",
+        "hash": "6ee587f1",
+        "encoded": "%7D)",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "489": {
+        "chunkId": "2c48de",
+        "hash": "3c11991d",
+        "encoded": ".catch(error%20=%3E%20%7B",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "490": {
+        "chunkId": "2c48de",
+        "hash": "7e9c0883",
+        "encoded": "console.error('%E2%9D%8C%20Scan%20failed:',%20error.message);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "491": {
+        "chunkId": "2c48de",
+        "hash": "4a4e2b3e",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "492": {
+        "chunkId": "2c48de",
+        "hash": "fef59608",
+        "encoded": "%7D);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "493": {
+        "chunkId": "2c48de",
+        "hash": "5424424e",
+        "encoded": "break;",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "495": {
+        "chunkId": "2c48de",
+        "hash": "0e77692c",
+        "encoded": "case%20'fix':",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "496": {
+        "chunkId": "2c48de",
+        "hash": "940e38cc",
+        "encoded": "const%20filePath%20=%20args%5B1%5D;",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "497": {
+        "chunkId": "2c48de",
+        "hash": "1b7381f3",
+        "encoded": "if%20(!filePath)%20%7B",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "498": {
+        "chunkId": "2c48de",
+        "hash": "98e938df",
+        "encoded": "console.error('%E2%9D%8C%20Please%20specify%20a%20file%20to%20fix');",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "499": {
+        "chunkId": "2c48de",
+        "hash": "a6b5c351",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "500": {
+        "chunkId": "2c48de",
+        "hash": "a4c4e83f",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "502": {
+        "chunkId": "2c48de",
+        "hash": "60635f17",
+        "encoded": "checker.autoFix(filePath)",
+        "prevChunkIds": []
+      },
+      "503": {
+        "chunkId": "2c48de",
+        "hash": "cb02fa7b",
+        "encoded": ".then(fixed%20=%3E%20%7B",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "504": {
+        "chunkId": "2c48de",
+        "hash": "f3309149",
+        "encoded": "console.log(fixed%20?%20'%E2%9C%85%20File%20fixed'%20:%20'%E2%84%B9%EF%B8%8F%20No%20fixes%20needed');",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "505": {
+        "chunkId": "2c48de",
+        "hash": "6eeb85cf",
+        "encoded": "process.exit(0);",
+        "prevChunkIds": []
+      },
+      "506": {
+        "chunkId": "2c48de",
+        "hash": "b5435407",
+        "encoded": "%7D)",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "507": {
+        "chunkId": "2c48de",
+        "hash": "9f741575",
+        "encoded": ".catch(error%20=%3E%20%7B",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "508": {
+        "chunkId": "2c48de",
+        "hash": "0728d605",
+        "encoded": "console.error('%E2%9D%8C%20Fix%20failed:',%20error.message);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "509": {
+        "chunkId": "2c48de",
+        "hash": "4734d003",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "510": {
+        "chunkId": "2c48de",
+        "hash": "b31210d2",
+        "encoded": "%7D);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "511": {
+        "chunkId": "2c48de",
+        "hash": "ba9435f5",
+        "encoded": "break;",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "513": {
+        "chunkId": "2c48de",
+        "hash": "06369393",
+        "encoded": "default:",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "514": {
+        "chunkId": "2c48de",
+        "hash": "02138072",
+        "encoded": "console.log('Usage:');",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "515": {
+        "chunkId": "2c48de",
+        "hash": "57127be6",
+        "encoded": "console.log('%20%20node%20syntax-checker.js%20scan%20%5Bdirectory%5D');",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "516": {
+        "chunkId": "2c48de",
+        "hash": "4042f206",
+        "encoded": "console.log('%20%20node%20syntax-checker.js%20fix%20%3Cfile%3E');",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "517": {
+        "chunkId": "2c48de",
+        "hash": "4e532e9c",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "518": {
+        "chunkId": "2c48de",
+        "hash": "27ee0bdd",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "519": {
+        "chunkId": "2c48de",
+        "hash": "431c1884",
+        "encoded": "%7D",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      },
+      "521": {
+        "chunkId": "2c48de",
+        "hash": "97faa90b",
+        "encoded": "module.exports%20=%20SyntaxChecker;",
+        "prevChunkIds": [
+          "d0f2d4"
+        ]
+      }
+    }
+  }
+}

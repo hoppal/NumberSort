@@ -1,0 +1,475 @@
+{
+  "index.js": {
+    "filename": "index.js",
+    "path": "index.js",
+    "version": "1.1",
+    "chunks": {
+      "08ebdc": {
+        "user": "Haroon Oppal",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1770711968,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "chat",
+        "type": "applyChanges",
+        "hash": "f3ee2297",
+        "messageId": "system_1d6f2690-0650-11f1-99c0-a916ce38b180",
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "3": {
+        "chunkId": "08ebdc",
+        "hash": "62512d72",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "08ebdc",
+        "hash": "f2ad3d4c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "08ebdc",
+        "hash": "42eaf4fa",
+        "encoded": "constructor()%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "08ebdc",
+        "hash": "6a3f2143",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "08ebdc",
+        "hash": "f847a38b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "08ebdc",
+        "hash": "7ca1406f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "08ebdc",
+        "hash": "2d6382cd",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "08ebdc",
+        "hash": "d1ad6146",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "08ebdc",
+        "hash": "0e166023",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "08ebdc",
+        "hash": "b14d68ea",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "08ebdc",
+        "hash": "880eeeff",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "08ebdc",
+        "hash": "74bd4e46",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "08ebdc",
+        "hash": "ac7fba9c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "08ebdc",
+        "hash": "0b4804f7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "08ebdc",
+        "hash": "464a514d",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "08ebdc",
+        "hash": "5c9d24d4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "08ebdc",
+        "hash": "6f323754",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "08ebdc",
+        "hash": "ad9f0305",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "08ebdc",
+        "hash": "aa2b52c0",
+        "encoded": "const%20path%20=%20require('path');",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "08ebdc",
+        "hash": "aa5a1e4d",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "08ebdc",
+        "hash": "ac69e76f",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "08ebdc",
+        "hash": "3674f723",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "08ebdc",
+        "hash": "f37ecbe7",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "08ebdc",
+        "hash": "f825b8cd",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "08ebdc",
+        "hash": "0901f992",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "08ebdc",
+        "hash": "7ebeb133",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "08ebdc",
+        "hash": "c9e7ebd5",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "08ebdc",
+        "hash": "c6a0d959",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "08ebdc",
+        "hash": "2f343238",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "08ebdc",
+        "hash": "44e12b83",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "08ebdc",
+        "hash": "f6490669",
+        "encoded": "%7D);",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "08ebdc",
+        "hash": "f4d40e67",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "08ebdc",
+        "hash": "e0563286",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "08ebdc",
+        "hash": "92ab12a1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "08ebdc",
+        "hash": "de9474c5",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "08ebdc",
+        "hash": "6d1e7132",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "08ebdc",
+        "hash": "0c95109b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "08ebdc",
+        "hash": "eb3a1c61",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "08ebdc",
+        "hash": "99a2c485",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "08ebdc",
+        "hash": "dd8c4f31",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "08ebdc",
+        "hash": "9a442958",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "08ebdc",
+        "hash": "560f69fa",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "08ebdc",
+        "hash": "e705b6ed",
+        "encoded": "default:",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "08ebdc",
+        "hash": "e40a7bcd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "08ebdc",
+        "hash": "ed68a824",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "08ebdc",
+        "hash": "fa2f2a3f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "08ebdc",
+        "hash": "23abfa81",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "08ebdc",
+        "hash": "957e3bcc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "281": {
+        "chunkId": "08ebdc",
+        "hash": "82f1babe",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "285": {
+        "chunkId": "08ebdc",
+        "hash": "f128a4c6",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "08ebdc",
+        "hash": "d71f86cc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "08ebdc",
+        "hash": "2f5a3fe1",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "08ebdc",
+        "hash": "5ffb6675",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "08ebdc",
+        "hash": "b31bc060",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "08ebdc",
+        "hash": "3811d658",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "318": {
+        "chunkId": "08ebdc",
+        "hash": "8a6ff4be",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "320": {
+        "chunkId": "08ebdc",
+        "hash": "14d8bef5",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "324": {
+        "chunkId": "08ebdc",
+        "hash": "d851224f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "333": {
+        "chunkId": "08ebdc",
+        "hash": "d9b48a24",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "334": {
+        "chunkId": "08ebdc",
+        "hash": "65226cb2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "335": {
+        "chunkId": "08ebdc",
+        "hash": "d6f4908c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "338": {
+        "chunkId": "08ebdc",
+        "hash": "c1fcfe49",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "352": {
+        "chunkId": "08ebdc",
+        "hash": "37999362",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "361": {
+        "chunkId": "08ebdc",
+        "hash": "967cd31b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "376": {
+        "chunkId": "08ebdc",
+        "hash": "b3bd566b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "377": {
+        "chunkId": "08ebdc",
+        "hash": "53e09fdc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "378": {
+        "chunkId": "08ebdc",
+        "hash": "749a6433",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "386": {
+        "chunkId": "08ebdc",
+        "hash": "247f22e5",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "388": {
+        "chunkId": "08ebdc",
+        "hash": "038ad6d6",
+        "encoded": "process.exit(0);",
+        "prevChunkIds": []
+      },
+      "389": {
+        "chunkId": "08ebdc",
+        "hash": "8985478b",
+        "encoded": "%7D%20catch%20(error)%20%7B",
+        "prevChunkIds": []
+      },
+      "391": {
+        "chunkId": "08ebdc",
+        "hash": "2e722c23",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "393": {
+        "chunkId": "08ebdc",
+        "hash": "0247d8ad",
+        "encoded": "%7D;",
+        "prevChunkIds": []
+      },
+      "402": {
+        "chunkId": "08ebdc",
+        "hash": "df7d8003",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "407": {
+        "chunkId": "08ebdc",
+        "hash": "ab9bce19",
+        "encoded": "process.exit(1);",
+        "prevChunkIds": []
+      },
+      "411": {
+        "chunkId": "08ebdc",
+        "hash": "0952462d",
+        "encoded": "if%20(require.main%20===%20module)%20%7B",
+        "prevChunkIds": []
+      }
+    }
+  }
+}
